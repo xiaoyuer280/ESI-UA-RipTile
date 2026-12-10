@@ -1,0 +1,3262 @@
+[
+  {
+    "path": ".gitignore",
+    "size_bytes": 196,
+    "sha256": "c8e67c4bd4fe6a01cff7877a540921a0007a6de5e3724a2bb39b8cd54779184f"
+  },
+  {
+    "path": "Online_Resource_1/README_ESM_1.txt",
+    "size_bytes": 1539,
+    "sha256": "2a867a58da96575785c38672f780a3567cc821ad758ffa3fff24caa05fe97db6"
+  },
+  {
+    "path": "Online_Resource_1/audit/Dianchi_s2_headline_resolve.json",
+    "size_bytes": 5721,
+    "sha256": "52f2749849ab0f93d286922d95eb324f95d39c42a56289f416045a6c0820b5ca"
+  },
+  {
+    "path": "Online_Resource_1/audit/Erhai_s2_headline_resolve.json",
+    "size_bytes": 5956,
+    "sha256": "7030fc7119215490c28b37c4c86cdb2c8f6fa318650947c664204fccdcf3dbcf"
+  },
+  {
+    "path": "Online_Resource_1/audit/Fuxian_s2_headline_resolve.json",
+    "size_bytes": 4708,
+    "sha256": "b0cf3ab336766585f619a75342ace4d1e28000624f0792fceb62eb9fce605052"
+  },
+  {
+    "path": "Online_Resource_1/audit/dianchi_boundary_decomposition.json",
+    "size_bytes": 277,
+    "sha256": "5f43239b6e340f868a9e4561bccf9122590d11e760084d12fcb942f970cbfe55"
+  },
+  {
+    "path": "Online_Resource_1/audit/headline_coverage.csv",
+    "size_bytes": 2184,
+    "sha256": "ba94080543de7c62d234da48f5903d8aad8ebc1fc58fed78abc685968f8877e3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e0_nominal/geometry.json",
+    "size_bytes": 30748,
+    "sha256": "efcac4c4a24129c28e68e653159692e588bb553299ca12c6c987758426b58ef7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e0_nominal/incidence.npz",
+    "size_bytes": 4797,
+    "sha256": "82a4bbc098c8f0cb80a3cd20411a3fb27d51a5d9f00b4daa51c600580f5d79e8"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e0_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "641e32694c2a7ed5cc8d15779bf726a39df4ab286aaee7b11acbc502cc3d5358"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e0_outward/geometry.json",
+    "size_bytes": 44652,
+    "sha256": "b81d98930008043fb21085bc54cd17fa1bbd181a8b881a6b309579d2e1c1afae"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e0_outward/incidence.npz",
+    "size_bytes": 4800,
+    "sha256": "0295a59f241e33711988130d29520ce58d00d0f5bbbab2f72ad08fb6b525ad64"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e0_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "4f58300fb9f20642cb12fc029cfafd1450fc2fcb0f94d13ad5f28a474b42144e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e200_nominal/geometry.json",
+    "size_bytes": 30980,
+    "sha256": "b3d55cc56fd208eed91c5906dc98b6d5b4fe99ad56c3fba4e2a12e3638bac7ed"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e200_nominal/incidence.npz",
+    "size_bytes": 5495,
+    "sha256": "7bb7d7161c46d23a4f3db8ed1b2b595c41eddcc8167a134c943025178d0617fa"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e200_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "3b0b54b641bdb017afbd8a105119b30b1b7addaafca2ec79e001943b4b6fe54a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e200_outward/geometry.json",
+    "size_bytes": 44185,
+    "sha256": "6d96fcef72e7c96e7e7eb795841b4c7a40867f97d0a838d005b75efca2a8c197"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e200_outward/incidence.npz",
+    "size_bytes": 5495,
+    "sha256": "7bb7d7161c46d23a4f3db8ed1b2b595c41eddcc8167a134c943025178d0617fa"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "69eaab8991085f2f8eb468ae61853e697461ac883ecdf1ddd7026440aa635c2b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e400_nominal/geometry.json",
+    "size_bytes": 31275,
+    "sha256": "ed26a91403084a72adce543d19462d090615a14ec60d226c774a233343fdbd67"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e400_nominal/incidence.npz",
+    "size_bytes": 6126,
+    "sha256": "9bfbdae4bcbf5c44177f00591108764f907455e95ffd14bfaf321f56358ad09b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e400_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "6dab774e7f854db4794c46a491d16165ee75ade6251722996b48d406b1364ef0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e400_outward/geometry.json",
+    "size_bytes": 43509,
+    "sha256": "8e57fb59038a96654b77287ec9bfac822827bc20da9f2dec00fd7f3453accf29"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e400_outward/incidence.npz",
+    "size_bytes": 6126,
+    "sha256": "9bfbdae4bcbf5c44177f00591108764f907455e95ffd14bfaf321f56358ad09b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e400_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "d2190f65abd8fd0942926b262ff1cacd837cf2cd3d569e81223edea19f22ba14"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e800_nominal/geometry.json",
+    "size_bytes": 32085,
+    "sha256": "0f9098a439c10ce3c2b5b683b2fcb219b40cf6b4a2e5f5c258dd69d3ac850639"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e800_nominal/incidence.npz",
+    "size_bytes": 7532,
+    "sha256": "8ee6224a0e2c30d22ce0e5c981079734f28b05edd0e5ec51ca00acf048cd9887"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e800_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "f32c1361cbbeda902962b730219c1644727118bdb9cc335b1794e89e00df1132"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e800_outward/geometry.json",
+    "size_bytes": 43080,
+    "sha256": "f1b48491d9b5446046e5338dd01fd60b6fbe68b01b2cbb01cc906ce2d636a1d3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e800_outward/incidence.npz",
+    "size_bytes": 7532,
+    "sha256": "8ee6224a0e2c30d22ce0e5c981079734f28b05edd0e5ec51ca00acf048cd9887"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d200_e800_outward/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "e880d28fefa46b7d55cdd2ee72cc7f60878bc2b142d21c64574aa3efa15a1e57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e0_nominal/geometry.json",
+    "size_bytes": 29230,
+    "sha256": "8fd2fa8734eec1fcdacca938df715fea1abc619acbf2462857a202722694df28"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e0_nominal/incidence.npz",
+    "size_bytes": 4541,
+    "sha256": "ebc38cb1c12db5720a3146cd7796e9c285c6f077881b45842af78c8231b9bf34"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e0_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "36c67931a162f6e57f50ef6428afeff50fb213838a0e8fc4285d482520939b2b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e0_outward/geometry.json",
+    "size_bytes": 43129,
+    "sha256": "3c4e453bfe6513f19fdb1dc9169a53b4012b8a77e7a3d4787dc36f4fd98c9a0b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e0_outward/incidence.npz",
+    "size_bytes": 4541,
+    "sha256": "ebc38cb1c12db5720a3146cd7796e9c285c6f077881b45842af78c8231b9bf34"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e0_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "1fd6854f7c43cdc78be299e4a8240d2051439b5190094337b0272a3e6ebee979"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e200_nominal/geometry.json",
+    "size_bytes": 29702,
+    "sha256": "ef0ffe584219f3b89606d2af35c540b2fe1d5aedc94751055e2f5a3970b3cd0d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e200_nominal/incidence.npz",
+    "size_bytes": 5274,
+    "sha256": "e9bc0e828d937ce30d3e95d4edb5e510499ceec1c2d90f3b26a67475ae70849b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e200_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "1f4d8e2775991123d68e102e026fa3a396334eb788e5174568cc576dd7f2f9bd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e200_outward/geometry.json",
+    "size_bytes": 42907,
+    "sha256": "3420e974555e509134447fce5caece12755766d8596c1683a54a30f727d2d58b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e200_outward/incidence.npz",
+    "size_bytes": 5274,
+    "sha256": "e9bc0e828d937ce30d3e95d4edb5e510499ceec1c2d90f3b26a67475ae70849b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "037b511ec7382a10b20a0bd0136d56ddf96073fea8a904c95a212c7d68a7cb2b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e400_nominal/geometry.json",
+    "size_bytes": 30113,
+    "sha256": "baceb093a4ff9933f98518fe4b702332913be301ee05f930731f2b217ad32392"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e400_nominal/incidence.npz",
+    "size_bytes": 6055,
+    "sha256": "9e4fa9e7048a2f7dfa3f1dc37dc3bf269c0668f1cafc811ea7ae7729ab9ebb16"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e400_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "83410b231389c874a0e7b336f127ff93cfbd62006f45cd7b17b98c51f96d852b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e400_outward/geometry.json",
+    "size_bytes": 42347,
+    "sha256": "4caab91200b6dd0ef4abe3afb3be84811b762af7bfe19446f5cb432bc8cca0c1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e400_outward/incidence.npz",
+    "size_bytes": 6055,
+    "sha256": "9e4fa9e7048a2f7dfa3f1dc37dc3bf269c0668f1cafc811ea7ae7729ab9ebb16"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "04f7f077db5f0e3584f137d59dedd773cc0199db5b37df5152543faed9b272e2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e800_nominal/geometry.json",
+    "size_bytes": 30894,
+    "sha256": "c0cc634563f653ae4b72fcf58625696e3bf3bc8bb5b5144424c04da1c33a1552"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e800_nominal/incidence.npz",
+    "size_bytes": 7358,
+    "sha256": "9d449778052681f3066faf6ca1bf09995fe0e1d401051154ae63ce2ec0990cb3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e800_nominal/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "d17cf8b2c6128a665d094179dc68781ae28d629771f29d410d8303bc937a7ca3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e800_outward/geometry.json",
+    "size_bytes": 41889,
+    "sha256": "6d07c48d6c5f081e1c50c57b984db4853cb822a66ffcdb5f7f1b9ffda4ee12b2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e800_outward/incidence.npz",
+    "size_bytes": 7358,
+    "sha256": "9d449778052681f3066faf6ca1bf09995fe0e1d401051154ae63ce2ec0990cb3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d600_e800_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "f465fe36c484fc7d2d16f484b0e86ccd70f084fd0f94e4b4b2df237f40aa121f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e0_nominal/geometry.json",
+    "size_bytes": 28540,
+    "sha256": "ea05fc8e19886c76a1a16363b4aeac640b9b31972c2672cb2917f44a00894920"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e0_nominal/incidence.npz",
+    "size_bytes": 2115,
+    "sha256": "3b53caa69eb9df9519d0fbb73b9e38e6624833003051363fcd923eac4f95db1c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e0_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "5d60ec0bc1d806b74d36dbac3df7c4ad2db7f805a20cfede0d658e3cc7bc1ad0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e0_outward/geometry.json",
+    "size_bytes": 42439,
+    "sha256": "d086152382398f329efcfc639d259293d4a688f155b9bd1d23ed3c4e3f9d8505"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e0_outward/incidence.npz",
+    "size_bytes": 2115,
+    "sha256": "3b53caa69eb9df9519d0fbb73b9e38e6624833003051363fcd923eac4f95db1c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e0_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "6f26e08d6311700728a2cc452ef9f9787896a7d2aa654534cd5b7fa9d637d427"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e200_nominal/geometry.json",
+    "size_bytes": 29310,
+    "sha256": "7f0e5a06a07258469521d61c9584af04348ec3e288920e66b162c7b37a6ef7d5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e200_nominal/incidence.npz",
+    "size_bytes": 2273,
+    "sha256": "74322747685310d26cb8012b3a7f9186fefa634e0e841453fd1dee5a4219a56f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e200_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "794e98fb7e589e2ff9448d1eb4451e16a5739f838f21b3ab1273958a2779f409"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e200_outward/geometry.json",
+    "size_bytes": 42515,
+    "sha256": "82cc50ac86beb3eac053e759779d9e36ac2cde4f7244cdb2676512449d17d434"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e200_outward/incidence.npz",
+    "size_bytes": 2273,
+    "sha256": "74322747685310d26cb8012b3a7f9186fefa634e0e841453fd1dee5a4219a56f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e200_outward/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "2d1c4558b7d37ecb932b407ca869d0a30540874f055fe394fa53c6c57daecc76"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e400_nominal/geometry.json",
+    "size_bytes": 29517,
+    "sha256": "6f0840b77df3bf918050cb27f12e5f4bd678e5c4d02236ff98c2b19cc08ea2ee"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e400_nominal/incidence.npz",
+    "size_bytes": 2377,
+    "sha256": "0d658816fd44b9c45b7df4908518db28d7838f1a4bb622ae93ebf31978d4a4fd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e400_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "1f17ab82ab80bba943ec7eaaf893d22f406ce28c2947be3565a0d9f2f3b716ac"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e400_outward/geometry.json",
+    "size_bytes": 41751,
+    "sha256": "fc502d143279549811e4f795b220c8ca2d5a09c1e8e0ad5f7bf005b120d4bef7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e400_outward/incidence.npz",
+    "size_bytes": 2377,
+    "sha256": "0d658816fd44b9c45b7df4908518db28d7838f1a4bb622ae93ebf31978d4a4fd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e400_outward/solver_summary.json",
+    "size_bytes": 620,
+    "sha256": "cc63364d81a4c35951ddfc7331178c6e3c4315df970098938fb97c05e574df10"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e800_nominal/geometry.json",
+    "size_bytes": 30347,
+    "sha256": "d2a8c0c6ac21dca61d7ea06a38a10c464a6d9026c2ba6d70939cff18baeccfcd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e800_nominal/incidence.npz",
+    "size_bytes": 2633,
+    "sha256": "0acc11e8d1cf9d7331f03009a77e3b2f885ad744ba31f0d7f10ecff708b55f30"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e800_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "188c20f5f1955681ee7e4a2053239343b5839d011c8b374bfc375b60d2730735"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e800_outward/geometry.json",
+    "size_bytes": 41342,
+    "sha256": "593dc136e2304bc4a428e75a8a9453411a01bb0d23c7a80de56e29042ce95440"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e800_outward/incidence.npz",
+    "size_bytes": 2633,
+    "sha256": "0acc11e8d1cf9d7331f03009a77e3b2f885ad744ba31f0d7f10ecff708b55f30"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Dianchi_d800_e800_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "bb1d94d854da12df816d926c6181ac0cdf959490095dfdc4ea0c3ab7c95c6c08"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e0_nominal/geometry.json",
+    "size_bytes": 21990,
+    "sha256": "57c5d9c499ecffa69781ca25f8f94e00e48909601a7fd31d1e8d4006f41fbfb4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e0_nominal/incidence.npz",
+    "size_bytes": 4367,
+    "sha256": "2f6a4454be680cfebc26cd0663a5642ac410462344056db5f32fe07dc74a91ba"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e0_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "effc6f8e0b6eefa955833fdcb9b14dd24da34577fbc70e83e858f7aa904deb9a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e0_outward/geometry.json",
+    "size_bytes": 28945,
+    "sha256": "7d6192778cfacd11e6d447775e29a9d52d1907a32a3aecb03fd260268e974dfd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e0_outward/incidence.npz",
+    "size_bytes": 4367,
+    "sha256": "2f6a4454be680cfebc26cd0663a5642ac410462344056db5f32fe07dc74a91ba"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "f4d3306352e2e18147803e0d4409bb282e4ad3d1d73083b8d87fe749f1de671b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e200_nominal/geometry.json",
+    "size_bytes": 23165,
+    "sha256": "782665de5537166f64ff7d2c2b32dd698402bd1b28e71a6e567b1ced7348c38a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e200_nominal/incidence.npz",
+    "size_bytes": 5035,
+    "sha256": "89c6ea56ba75cbaf2f74641913e83512badcc4eccbf1fdcadb816b652fd0f4a2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e200_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "6d818fba9a03ea2a54b61499eaca96acae587d92e8f662e1b3752d8000d04a14"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e200_outward/geometry.json",
+    "size_bytes": 30001,
+    "sha256": "c26cd79e03db21aea222b1478d2e84e4f8edccee5089a0d9b0ef1dc97468e4e4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e200_outward/incidence.npz",
+    "size_bytes": 5035,
+    "sha256": "89c6ea56ba75cbaf2f74641913e83512badcc4eccbf1fdcadb816b652fd0f4a2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e200_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "3ebe95c319afe6b7186aa31d28bd727a87818caf8b1c6e5dc78cc07569e3f85c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e400_nominal/geometry.json",
+    "size_bytes": 24232,
+    "sha256": "96f48c816fed585d7007a5e9301e7e7974bb3f0247f491e45f2164a9c63a8f63"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e400_nominal/incidence.npz",
+    "size_bytes": 5781,
+    "sha256": "acdd6eb6283da2f358cc5de6fdd1065b7470bef5d4a6761cdfd43217cb642d77"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e400_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "1444468f33dae0ca3dbba9ba0a0192a30e53907d654d480ca93cf55ef1af2dbd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e400_outward/geometry.json",
+    "size_bytes": 30959,
+    "sha256": "d4dbc1586d34f355365669458db80d0c37ec22de5b376ce048538a44077a55c2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e400_outward/incidence.npz",
+    "size_bytes": 5781,
+    "sha256": "acdd6eb6283da2f358cc5de6fdd1065b7470bef5d4a6761cdfd43217cb642d77"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e400_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "ecf5258fa6dfa29da394db744570a01b885da25dd985ddbd40a7294bf4aa02a0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e800_nominal/geometry.json",
+    "size_bytes": 26054,
+    "sha256": "9bf5e6ada5dff67541b862c8f19f57f81a812501694e1c61a25bfa2275722fc2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e800_nominal/incidence.npz",
+    "size_bytes": 7141,
+    "sha256": "8b009b6a29b63640ce6c4080e5176b23ccc7e6bc3b59f27c184c737177d8f0e5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e800_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "16a251c996089d6768d7d2a8a7a24ce8a612f74bc67093dab58274ab8669a232"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e800_outward/geometry.json",
+    "size_bytes": 32722,
+    "sha256": "510e78fd416ba26d859200b87d5bc89eb7ee896e213b4fdc1b8de18b80d428cc"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e800_outward/incidence.npz",
+    "size_bytes": 7141,
+    "sha256": "8b009b6a29b63640ce6c4080e5176b23ccc7e6bc3b59f27c184c737177d8f0e5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d200_e800_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "f9f593791708d959f1b00bb7408c784ab77e361f60872e7c5d9a7629a9993e57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e0_nominal/geometry.json",
+    "size_bytes": 20695,
+    "sha256": "99ca019e3acc78c542339bb58c8c9c16e75ac0109f64653daf158b78fee53a25"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e0_nominal/incidence.npz",
+    "size_bytes": 4194,
+    "sha256": "614cebb9802ea5a3554b5240c73ec4c2bf547791641372c5a95a137552cb6a57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e0_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "dad3197d4f15dfc8385cb0c9f9e5de5f27c26023acc172597de80305d26023a5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e0_outward/geometry.json",
+    "size_bytes": 27650,
+    "sha256": "a417ce1195f046da07867f8fd3ab40693a39d22244bc0bc409512d7d086925ff"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e0_outward/incidence.npz",
+    "size_bytes": 4194,
+    "sha256": "614cebb9802ea5a3554b5240c73ec4c2bf547791641372c5a95a137552cb6a57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "fc0d90e7fb955b37a7bb6e96e3cdc72046807ec775fcc0080154364a80377646"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e200_nominal/geometry.json",
+    "size_bytes": 21756,
+    "sha256": "473cebdf9ee18376306b476afb01d120a4b7a6aedb6dc33a6e70a00dd62fec64"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e200_nominal/incidence.npz",
+    "size_bytes": 4859,
+    "sha256": "d63656eec9b50f4d3c29c9ec78d3fe233fdbb1028c960b45bb1a91875689e087"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e200_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "36e279dc415cecda9a041abf5e3d46b0b8984a9598b1d9ec7bed9e93e98b7d7b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e200_outward/geometry.json",
+    "size_bytes": 28592,
+    "sha256": "83623fc1c8ad24463e1b93f63dc5f808d228fec46e9db6495bea95d4296f7626"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e200_outward/incidence.npz",
+    "size_bytes": 4859,
+    "sha256": "d63656eec9b50f4d3c29c9ec78d3fe233fdbb1028c960b45bb1a91875689e087"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e200_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "67402b248c7c44901396e17fa957d16cbd1944b9e445d0a80493d57768e08e54"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e400_nominal/geometry.json",
+    "size_bytes": 22947,
+    "sha256": "1ab1d352203b90dd12f8dfeb7e693cc315c6ef4d98f12b240c737a2bb0fcfab2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e400_nominal/incidence.npz",
+    "size_bytes": 5538,
+    "sha256": "160e9bc5c935a26460f26bce9913083c67f1e70ac0c35a4b88e9a5456e1f104a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e400_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "8eedfdb63e30d5a69eb1bc783ae734be6b5195581796f4e5d22637836a58b071"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e400_outward/geometry.json",
+    "size_bytes": 29674,
+    "sha256": "81c4e376c3ae97b50c4fb591b4f497ff536fcd1d1abe23dd5e92a53a96b485f7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e400_outward/incidence.npz",
+    "size_bytes": 5544,
+    "sha256": "b2709c7a76303a5ef709f5d9170a28a945c5d9a81dd70b569e8c73ce218af39d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e400_outward/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "b33de3ee05699636f6884bdbf49bd73eee992180fcd6438d3aed846dffd5589a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e800_nominal/geometry.json",
+    "size_bytes": 24679,
+    "sha256": "d0e6f5ab5ec6206bce26102db509d6b34268d7fec5aa4337c7183ede74242714"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e800_nominal/incidence.npz",
+    "size_bytes": 6974,
+    "sha256": "f5ac8c3a8b2561b627839fabdb68f2a3dacf9114516c0c2266b7a2a8b716a995"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e800_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "95d914a47fc1e803189f43de26bc4d25662bba336430839ebd7e82a0cdda223b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e800_outward/geometry.json",
+    "size_bytes": 31347,
+    "sha256": "4ce673f10c8c572e199249dbd1995991f167151086bfd45dc2d42881ff3c223d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e800_outward/incidence.npz",
+    "size_bytes": 6974,
+    "sha256": "f5ac8c3a8b2561b627839fabdb68f2a3dacf9114516c0c2266b7a2a8b716a995"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d600_e800_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "fde152c488e563c8c5be0d854f7c852de082fbfac147edab0cf5e86c7032064d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e0_nominal/geometry.json",
+    "size_bytes": 20241,
+    "sha256": "d33c5bccd8e47c46840f10166cb9dc34773cc34aac60c9c0e1355c21d4f00b86"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e0_nominal/incidence.npz",
+    "size_bytes": 2050,
+    "sha256": "5f926ad1ba17fb7d95e5c50ff78a09b42926cc5782a4ec0486017c0b8ca8b83e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e0_nominal/solver_summary.json",
+    "size_bytes": 613,
+    "sha256": "0add403f8de5fcccb00b069fe5d6cfe48d47fedffddd8f34677bda5587977b88"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e0_outward/geometry.json",
+    "size_bytes": 27196,
+    "sha256": "8ea250c2f067bfd23993b60b3d4c317d7db17f517cdf91261f1cc0a1343de5c1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e0_outward/incidence.npz",
+    "size_bytes": 2050,
+    "sha256": "5f926ad1ba17fb7d95e5c50ff78a09b42926cc5782a4ec0486017c0b8ca8b83e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e0_outward/solver_summary.json",
+    "size_bytes": 613,
+    "sha256": "0f37a0e1eb4b7312f8fa58f9aca074dc7c8f8b6360f0b5a218b942a60284a0a5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e200_nominal/geometry.json",
+    "size_bytes": 20918,
+    "sha256": "25f199ee48a3f5af9b686bdc864ef032aebe5ab781a2485f4893a11f59e164dd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e200_nominal/incidence.npz",
+    "size_bytes": 2152,
+    "sha256": "df71b57a12cf51817b213a8b9fe6b670fb5b24e568c8ac01cd20d273ea993b57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e200_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "8b78315f19d9ac1de87d05709bce88c454944eb0ce2457b0a1fa390b06c4631b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e200_outward/geometry.json",
+    "size_bytes": 27754,
+    "sha256": "bf12da7b62df63d16e6964cac93d5828f2b0be049ba77fa6bdbfabb1ab21a826"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e200_outward/incidence.npz",
+    "size_bytes": 2152,
+    "sha256": "df71b57a12cf51817b213a8b9fe6b670fb5b24e568c8ac01cd20d273ea993b57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e200_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "e350779eedc7137f7c99e2704fc93d49cedfd3c3b53b9407a4f4b205bca69fde"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e400_nominal/geometry.json",
+    "size_bytes": 22225,
+    "sha256": "74f6ff113d5d70a62202c71353eba3a7647c31f5044c71122b6f622f5a707501"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e400_nominal/incidence.npz",
+    "size_bytes": 2303,
+    "sha256": "a1744b8bcb29382204884d82339faef6127917afcefcf2bee208c8bcb231d9b1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e400_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "3cb3b9824c65eb8dd90522adab4f183ff3f765f842d3a444b37ddabe6c1c2978"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e400_outward/geometry.json",
+    "size_bytes": 28952,
+    "sha256": "15746be8e8a6017c86c4f54d503ccd479b74b7478f88a3c88428d092cc9eebb7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e400_outward/incidence.npz",
+    "size_bytes": 2303,
+    "sha256": "a1744b8bcb29382204884d82339faef6127917afcefcf2bee208c8bcb231d9b1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "a63865e0e52338026dca6f3d8af5f44e8299aaad28c6e359f4e6f3b2db5bd345"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e800_nominal/geometry.json",
+    "size_bytes": 24241,
+    "sha256": "930071d82c5d9284f19ebb99d442289f353fc358e14fea060595cff814688243"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e800_nominal/incidence.npz",
+    "size_bytes": 2538,
+    "sha256": "4f9fee1d1499ae50ab2d5beb4a3ecded45688beeb803d591c4e52c9cfe4d831e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e800_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "d1f99d5d4f3e691dd6e4628a723f6a16a66c966b1ffc30f0e8d133172c9cd0bd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e800_outward/geometry.json",
+    "size_bytes": 30909,
+    "sha256": "989dff50accc1ac39f5a850b9c8618e6cdd6e3a03d219b865067f16fe1c03ad5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e800_outward/incidence.npz",
+    "size_bytes": 2538,
+    "sha256": "4f9fee1d1499ae50ab2d5beb4a3ecded45688beeb803d591c4e52c9cfe4d831e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Erhai_d800_e800_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "369c572985abb9d27a20a3f9605576e5c207e1075927e1d22df7dca1d27a4eca"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e0_nominal/geometry.json",
+    "size_bytes": 14842,
+    "sha256": "cbfdc5f882b2155dd2b2c30ec7e65232688d4c46cc7ce9315aeb8e13a6a96c6e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e0_nominal/incidence.npz",
+    "size_bytes": 3378,
+    "sha256": "57eed22a78adafe88c036cf54f06b5716805b0ed4c5becbdb9df375777ee5567"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e0_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "80f9fcb717cbe1aa8daffba1234249145009c190d16da6f88813a461d8836f3f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e0_outward/geometry.json",
+    "size_bytes": 18767,
+    "sha256": "5807b0a3d2cd5591a01d7a9acb70607880f8e627a9b9ff60384c0ba02577becd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e0_outward/incidence.npz",
+    "size_bytes": 3378,
+    "sha256": "57eed22a78adafe88c036cf54f06b5716805b0ed4c5becbdb9df375777ee5567"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e0_outward/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "fa7656a8985f455d3b829e1d7a64052ecf0d10f90651d79fc30cec7a8ad6dbfa"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e200_nominal/geometry.json",
+    "size_bytes": 15857,
+    "sha256": "9dde3a60cd37d0a17f30b45039a4d4caf7d5ac77bbaf993ed84ad2f49c57a872"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e200_nominal/incidence.npz",
+    "size_bytes": 4030,
+    "sha256": "8d46c701fcf240468d21e6c9579f131f3c2263389afb388cc64cc895d45d7928"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e200_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "94bca28957ee66cedd91902b77faec26c82bd25f3e9eddcf79c412ac113fc244"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e200_outward/geometry.json",
+    "size_bytes": 19799,
+    "sha256": "b09079e29bb855d8e5eae03068c34871086ab6f491e5e6d6a246890e8baec8f8"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e200_outward/incidence.npz",
+    "size_bytes": 4030,
+    "sha256": "8d46c701fcf240468d21e6c9579f131f3c2263389afb388cc64cc895d45d7928"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e200_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "9407f5d836e9081a32ca87e9321c0b4ee460a5d2c36697eccf1732c694784a43"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e400_nominal/geometry.json",
+    "size_bytes": 16537,
+    "sha256": "743f84ede565b9cb3d67457ec92e075480bd83d63b2b834e0fb98bba6003ab06"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e400_nominal/incidence.npz",
+    "size_bytes": 4488,
+    "sha256": "11657b52b6394ef5a5d7b1b9f84a14bc927c76a935d83725e1a39924577b996c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e400_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "9626b963963d8b9e8cd543c3ceea14be50ef60ca1858172a7111ab9c7c94efec"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e400_outward/geometry.json",
+    "size_bytes": 20467,
+    "sha256": "b7a8cf6e259417e89f2e08a463c7779e75884298200a25253274ce0ccff3240c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e400_outward/incidence.npz",
+    "size_bytes": 4488,
+    "sha256": "11657b52b6394ef5a5d7b1b9f84a14bc927c76a935d83725e1a39924577b996c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e400_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "ec512c6eb191cd2e77219dbdd132dbabc111620fe846de901516ca685517ccfc"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e800_nominal/geometry.json",
+    "size_bytes": 17617,
+    "sha256": "bb44e99acad2186aeed7ed0491e091221a843900fb028dbaf6b954fa96ed1345"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e800_nominal/incidence.npz",
+    "size_bytes": 5513,
+    "sha256": "5a52e2dd3329d86179f33e07c461a1c1dd81db620320c9f845f269a18515b254"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e800_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "c815e17e855562dab08b6dee00300820341c63ff57d126163a6c00d10fe983e4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e800_outward/geometry.json",
+    "size_bytes": 21538,
+    "sha256": "d166cc4e30199ec0ed5ebf1bfd60be465ac915db90156450002dedfc209e2b0e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e800_outward/incidence.npz",
+    "size_bytes": 5513,
+    "sha256": "5a52e2dd3329d86179f33e07c461a1c1dd81db620320c9f845f269a18515b254"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d200_e800_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "89a40f3f8dc98c30fc2212a17803709c3b7e537815ba1ff9ffea39d82aeddfe7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e0_nominal/geometry.json",
+    "size_bytes": 13938,
+    "sha256": "fba20cdf703f04eefee0b0682a5845fcb4ae53a4cf979292930f30765369d3c2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e0_nominal/incidence.npz",
+    "size_bytes": 3289,
+    "sha256": "2accdc2d392f789ff71924f2f05024aaaf662c45407f925575fd1362807a2ef6"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e0_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "9bb50a6d86c3de29c26b0bf25b32f0c64108610782e463d0637ae5664bfae3a5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e0_outward/geometry.json",
+    "size_bytes": 17863,
+    "sha256": "d1ea8bff7133699226058730f9abc007746e0e47aef6410257cc9b888efd3d51"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e0_outward/incidence.npz",
+    "size_bytes": 3289,
+    "sha256": "2accdc2d392f789ff71924f2f05024aaaf662c45407f925575fd1362807a2ef6"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "d00d84ca6a5af1275154e979b16a3aabbaf36d7e28fbfde404a489336b20593b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e200_nominal/geometry.json",
+    "size_bytes": 14727,
+    "sha256": "221f9a809e2aee84ba7f128a5d05b7433ded5074816b9867067f0782af2773e4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e200_nominal/incidence.npz",
+    "size_bytes": 3801,
+    "sha256": "3fb420f9a5532388627aca411a9c2ab888d6475e645dbf617a0424b460ab9d7a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e200_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "2b9ce89f3946a6bfc6ede4e3652746da22650021b9566c519a56e18f003a1b73"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e200_outward/geometry.json",
+    "size_bytes": 18669,
+    "sha256": "4db2547f4cc35490befc90e23af1f3d6ad2d6eacd0bca1ac11a8a82a0895451c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e200_outward/incidence.npz",
+    "size_bytes": 3801,
+    "sha256": "3fb420f9a5532388627aca411a9c2ab888d6475e645dbf617a0424b460ab9d7a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "abb3c38284f6a6debb845eb44e604fa49b8eb47671fe523082b3e6366c8d0c09"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e400_nominal/geometry.json",
+    "size_bytes": 15789,
+    "sha256": "38b1ff71b31afa4154d5e1ec6bc51b1b144b0fb52421362ed6004fb729741e21"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e400_nominal/incidence.npz",
+    "size_bytes": 4461,
+    "sha256": "3f0c582710580488e8c7d5d7eb7a47c94566853cebcc0866fb274b377aee3d7e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e400_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "04fecb946773c5bd65f68e7ee1ce1bef92b67941e3a4a2d11d2ae52481259fb0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e400_outward/geometry.json",
+    "size_bytes": 19719,
+    "sha256": "95ae52b49dbcab6fd3ad99dbbc430712bf39fd35ca911b323b8a9c74bf5c1a5a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e400_outward/incidence.npz",
+    "size_bytes": 4461,
+    "sha256": "3f0c582710580488e8c7d5d7eb7a47c94566853cebcc0866fb274b377aee3d7e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "7cb6ed6a65aa9b70dcfa7e991de177540d64ac52480ce64ce96a36b3bf29a930"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e800_nominal/geometry.json",
+    "size_bytes": 16846,
+    "sha256": "61e1d576efd87394d265fd671e20c83c4d4d0830153c18647e7a435b86a704bf"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e800_nominal/incidence.npz",
+    "size_bytes": 5380,
+    "sha256": "669c7a4dc772095d43dce7a98436aaf71446b0495b7a1b332a577f1fd3487185"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e800_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "8c1a5f3fecc5324c881a4a1984230c35071c2da11bb74d025cad6ecb24268bb5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e800_outward/geometry.json",
+    "size_bytes": 20767,
+    "sha256": "c444016adfa27cac31f0ece066f8bbc33dfb6c01cadbd0ed0141c591ee2cf48c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e800_outward/incidence.npz",
+    "size_bytes": 5380,
+    "sha256": "669c7a4dc772095d43dce7a98436aaf71446b0495b7a1b332a577f1fd3487185"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d600_e800_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "e6972a316db7b2b74fd1588d1517c16d04d2d3fa11030ad8166c32bff125d1c2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e0_nominal/geometry.json",
+    "size_bytes": 13416,
+    "sha256": "c6cd7647ddfa11183349f0e22de9e8eec17995898514c566d4991a2f4b5063c1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e0_nominal/incidence.npz",
+    "size_bytes": 1716,
+    "sha256": "108b0098a6e4c526b3de9eecd53510d366e005031f0aec9fa31261022580e413"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e0_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "d5e1e38fed9942184ff08b5596ec408151b58a4f6d358102785ce934bab3b57e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e0_outward/geometry.json",
+    "size_bytes": 17341,
+    "sha256": "d16f84936a851c4567e906615c5b7eb0dc0f3e8ab1e06d228499fd56b619e57a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e0_outward/incidence.npz",
+    "size_bytes": 1716,
+    "sha256": "108b0098a6e4c526b3de9eecd53510d366e005031f0aec9fa31261022580e413"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "10d8e24ff7bbd4511b5758d009530aa19550623d214335f0e1e88df474d89f0a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e200_nominal/geometry.json",
+    "size_bytes": 14266,
+    "sha256": "0a0e6fe25db8d8f4c2585c8f2bd5ddb40038c8d6acad173559e3eb922b9da1da"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e200_nominal/incidence.npz",
+    "size_bytes": 1841,
+    "sha256": "daea1726ff2d715275515cf72e3c01b9c46e0274070d720bf7ffd4e26446d489"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e200_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "a949bd75bd5dea3d92ffb3f82be30da7b8ddc38ca4949bfeaa6e14dc1c479de9"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e200_outward/geometry.json",
+    "size_bytes": 18208,
+    "sha256": "6671cd994f12d091511fb37965113e905efc48a0e5e1c7f1abb2e06df5d8af6a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e200_outward/incidence.npz",
+    "size_bytes": 1841,
+    "sha256": "daea1726ff2d715275515cf72e3c01b9c46e0274070d720bf7ffd4e26446d489"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "4468258d2735b9e4ef188731f45fb9588fca79fae92f269ae233e0fbc6cd3452"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e400_nominal/geometry.json",
+    "size_bytes": 15236,
+    "sha256": "e0e7bd80241e0018ff4d209b993812bf3575cf163402906c5906464f0ba4e526"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e400_nominal/incidence.npz",
+    "size_bytes": 1986,
+    "sha256": "1884f894a5a33eeb98cff9d680e95e02aa7cdb2612f7354bdfbcd61336f7d3a4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e400_nominal/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "8b657d913c9885ae4cdfd6bdf83619300bd4364b26f947798d3cf11c2f773a3f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e400_outward/geometry.json",
+    "size_bytes": 19166,
+    "sha256": "1ca619e6121997fc24456a6d2efcef6abdc01144145b1ae649647ec599fb8dc1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e400_outward/incidence.npz",
+    "size_bytes": 1986,
+    "sha256": "1884f894a5a33eeb98cff9d680e95e02aa7cdb2612f7354bdfbcd61336f7d3a4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "d11538a1455854ef3b8be6c1812b88c955255b4a50aa842b759770df8dcb79d0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e800_nominal/geometry.json",
+    "size_bytes": 16726,
+    "sha256": "e6e3cacc9dad3925354fd8e1e062c800336d0a0942adf7947fd62ffd0c59dd86"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e800_nominal/incidence.npz",
+    "size_bytes": 2185,
+    "sha256": "3961140dd74e0df1f457b40a1b6360fe8e4e5dad0beb1e0829aeca5dd6d0f2ca"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e800_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "915c7cbadcf00e39f6b5567140cc1a1000fddd43b21723d529277cc02a8f38e1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e800_outward/geometry.json",
+    "size_bytes": 20647,
+    "sha256": "db62b18c3791a563b1ce50dfc7b8a1895cafc58ae36f661a46343fda2264e48f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e800_outward/incidence.npz",
+    "size_bytes": 2185,
+    "sha256": "3961140dd74e0df1f457b40a1b6360fe8e4e5dad0beb1e0829aeca5dd6d0f2ca"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/Fuxian_d800_e800_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "2c2ffe6eb528be221146b043ff7e2f22c0dbadfbc0567fe0b2d455a9bb6cc63a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/audit.csv",
+    "size_bytes": 17693,
+    "sha256": "1e0046aba609e8b4fc1fbf58b45fd736702b6cd2a258be39fb83195803cc27c9"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical/rerun/environment.json",
+    "size_bytes": 203,
+    "sha256": "d934e355480eae964619b82a70e464947ac6462efa8b96e76cf4d5a1ded27ed3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e0_nominal/geometry.json",
+    "size_bytes": 30748,
+    "sha256": "efcac4c4a24129c28e68e653159692e588bb553299ca12c6c987758426b58ef7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e0_nominal/incidence.npz",
+    "size_bytes": 4797,
+    "sha256": "82a4bbc098c8f0cb80a3cd20411a3fb27d51a5d9f00b4daa51c600580f5d79e8"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e0_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "641e32694c2a7ed5cc8d15779bf726a39df4ab286aaee7b11acbc502cc3d5358"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e0_outward/geometry.json",
+    "size_bytes": 44652,
+    "sha256": "b81d98930008043fb21085bc54cd17fa1bbd181a8b881a6b309579d2e1c1afae"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e0_outward/incidence.npz",
+    "size_bytes": 4800,
+    "sha256": "0295a59f241e33711988130d29520ce58d00d0f5bbbab2f72ad08fb6b525ad64"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e0_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "4f58300fb9f20642cb12fc029cfafd1450fc2fcb0f94d13ad5f28a474b42144e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e200_nominal/geometry.json",
+    "size_bytes": 30980,
+    "sha256": "b3d55cc56fd208eed91c5906dc98b6d5b4fe99ad56c3fba4e2a12e3638bac7ed"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e200_nominal/incidence.npz",
+    "size_bytes": 5495,
+    "sha256": "7bb7d7161c46d23a4f3db8ed1b2b595c41eddcc8167a134c943025178d0617fa"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e200_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "3b0b54b641bdb017afbd8a105119b30b1b7addaafca2ec79e001943b4b6fe54a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e200_outward/geometry.json",
+    "size_bytes": 44185,
+    "sha256": "6d96fcef72e7c96e7e7eb795841b4c7a40867f97d0a838d005b75efca2a8c197"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e200_outward/incidence.npz",
+    "size_bytes": 5495,
+    "sha256": "7bb7d7161c46d23a4f3db8ed1b2b595c41eddcc8167a134c943025178d0617fa"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "69eaab8991085f2f8eb468ae61853e697461ac883ecdf1ddd7026440aa635c2b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e400_nominal/geometry.json",
+    "size_bytes": 31275,
+    "sha256": "ed26a91403084a72adce543d19462d090615a14ec60d226c774a233343fdbd67"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e400_nominal/incidence.npz",
+    "size_bytes": 6126,
+    "sha256": "9bfbdae4bcbf5c44177f00591108764f907455e95ffd14bfaf321f56358ad09b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e400_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "6dab774e7f854db4794c46a491d16165ee75ade6251722996b48d406b1364ef0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e400_outward/geometry.json",
+    "size_bytes": 43509,
+    "sha256": "8e57fb59038a96654b77287ec9bfac822827bc20da9f2dec00fd7f3453accf29"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e400_outward/incidence.npz",
+    "size_bytes": 6126,
+    "sha256": "9bfbdae4bcbf5c44177f00591108764f907455e95ffd14bfaf321f56358ad09b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e400_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "d2190f65abd8fd0942926b262ff1cacd837cf2cd3d569e81223edea19f22ba14"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e800_nominal/geometry.json",
+    "size_bytes": 32085,
+    "sha256": "0f9098a439c10ce3c2b5b683b2fcb219b40cf6b4a2e5f5c258dd69d3ac850639"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e800_nominal/incidence.npz",
+    "size_bytes": 7532,
+    "sha256": "8ee6224a0e2c30d22ce0e5c981079734f28b05edd0e5ec51ca00acf048cd9887"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e800_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "f32c1361cbbeda902962b730219c1644727118bdb9cc335b1794e89e00df1132"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e800_outward/geometry.json",
+    "size_bytes": 43080,
+    "sha256": "f1b48491d9b5446046e5338dd01fd60b6fbe68b01b2cbb01cc906ce2d636a1d3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e800_outward/incidence.npz",
+    "size_bytes": 7532,
+    "sha256": "8ee6224a0e2c30d22ce0e5c981079734f28b05edd0e5ec51ca00acf048cd9887"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d200_e800_outward/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "e880d28fefa46b7d55cdd2ee72cc7f60878bc2b142d21c64574aa3efa15a1e57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e0_nominal/geometry.json",
+    "size_bytes": 29230,
+    "sha256": "8fd2fa8734eec1fcdacca938df715fea1abc619acbf2462857a202722694df28"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e0_nominal/incidence.npz",
+    "size_bytes": 4541,
+    "sha256": "ebc38cb1c12db5720a3146cd7796e9c285c6f077881b45842af78c8231b9bf34"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e0_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "36c67931a162f6e57f50ef6428afeff50fb213838a0e8fc4285d482520939b2b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e0_outward/geometry.json",
+    "size_bytes": 43129,
+    "sha256": "3c4e453bfe6513f19fdb1dc9169a53b4012b8a77e7a3d4787dc36f4fd98c9a0b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e0_outward/incidence.npz",
+    "size_bytes": 4541,
+    "sha256": "ebc38cb1c12db5720a3146cd7796e9c285c6f077881b45842af78c8231b9bf34"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e0_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "1fd6854f7c43cdc78be299e4a8240d2051439b5190094337b0272a3e6ebee979"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e200_nominal/geometry.json",
+    "size_bytes": 29702,
+    "sha256": "ef0ffe584219f3b89606d2af35c540b2fe1d5aedc94751055e2f5a3970b3cd0d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e200_nominal/incidence.npz",
+    "size_bytes": 5274,
+    "sha256": "e9bc0e828d937ce30d3e95d4edb5e510499ceec1c2d90f3b26a67475ae70849b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e200_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "1f4d8e2775991123d68e102e026fa3a396334eb788e5174568cc576dd7f2f9bd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e200_outward/geometry.json",
+    "size_bytes": 42907,
+    "sha256": "3420e974555e509134447fce5caece12755766d8596c1683a54a30f727d2d58b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e200_outward/incidence.npz",
+    "size_bytes": 5274,
+    "sha256": "e9bc0e828d937ce30d3e95d4edb5e510499ceec1c2d90f3b26a67475ae70849b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "037b511ec7382a10b20a0bd0136d56ddf96073fea8a904c95a212c7d68a7cb2b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e400_nominal/geometry.json",
+    "size_bytes": 30113,
+    "sha256": "baceb093a4ff9933f98518fe4b702332913be301ee05f930731f2b217ad32392"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e400_nominal/incidence.npz",
+    "size_bytes": 6055,
+    "sha256": "9e4fa9e7048a2f7dfa3f1dc37dc3bf269c0668f1cafc811ea7ae7729ab9ebb16"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e400_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "83410b231389c874a0e7b336f127ff93cfbd62006f45cd7b17b98c51f96d852b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e400_outward/geometry.json",
+    "size_bytes": 42347,
+    "sha256": "4caab91200b6dd0ef4abe3afb3be84811b762af7bfe19446f5cb432bc8cca0c1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e400_outward/incidence.npz",
+    "size_bytes": 6055,
+    "sha256": "9e4fa9e7048a2f7dfa3f1dc37dc3bf269c0668f1cafc811ea7ae7729ab9ebb16"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "04f7f077db5f0e3584f137d59dedd773cc0199db5b37df5152543faed9b272e2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e800_nominal/geometry.json",
+    "size_bytes": 30894,
+    "sha256": "c0cc634563f653ae4b72fcf58625696e3bf3bc8bb5b5144424c04da1c33a1552"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e800_nominal/incidence.npz",
+    "size_bytes": 7358,
+    "sha256": "9d449778052681f3066faf6ca1bf09995fe0e1d401051154ae63ce2ec0990cb3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e800_nominal/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "d17cf8b2c6128a665d094179dc68781ae28d629771f29d410d8303bc937a7ca3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e800_outward/geometry.json",
+    "size_bytes": 41889,
+    "sha256": "6d07c48d6c5f081e1c50c57b984db4853cb822a66ffcdb5f7f1b9ffda4ee12b2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e800_outward/incidence.npz",
+    "size_bytes": 7358,
+    "sha256": "9d449778052681f3066faf6ca1bf09995fe0e1d401051154ae63ce2ec0990cb3"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d600_e800_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "f465fe36c484fc7d2d16f484b0e86ccd70f084fd0f94e4b4b2df237f40aa121f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e0_nominal/geometry.json",
+    "size_bytes": 28540,
+    "sha256": "ea05fc8e19886c76a1a16363b4aeac640b9b31972c2672cb2917f44a00894920"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e0_nominal/incidence.npz",
+    "size_bytes": 2115,
+    "sha256": "3b53caa69eb9df9519d0fbb73b9e38e6624833003051363fcd923eac4f95db1c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e0_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "5d60ec0bc1d806b74d36dbac3df7c4ad2db7f805a20cfede0d658e3cc7bc1ad0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e0_outward/geometry.json",
+    "size_bytes": 42439,
+    "sha256": "d086152382398f329efcfc639d259293d4a688f155b9bd1d23ed3c4e3f9d8505"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e0_outward/incidence.npz",
+    "size_bytes": 2115,
+    "sha256": "3b53caa69eb9df9519d0fbb73b9e38e6624833003051363fcd923eac4f95db1c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e0_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "6f26e08d6311700728a2cc452ef9f9787896a7d2aa654534cd5b7fa9d637d427"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e200_nominal/geometry.json",
+    "size_bytes": 29310,
+    "sha256": "7f0e5a06a07258469521d61c9584af04348ec3e288920e66b162c7b37a6ef7d5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e200_nominal/incidence.npz",
+    "size_bytes": 2273,
+    "sha256": "74322747685310d26cb8012b3a7f9186fefa634e0e841453fd1dee5a4219a56f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e200_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "794e98fb7e589e2ff9448d1eb4451e16a5739f838f21b3ab1273958a2779f409"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e200_outward/geometry.json",
+    "size_bytes": 42515,
+    "sha256": "82cc50ac86beb3eac053e759779d9e36ac2cde4f7244cdb2676512449d17d434"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e200_outward/incidence.npz",
+    "size_bytes": 2273,
+    "sha256": "74322747685310d26cb8012b3a7f9186fefa634e0e841453fd1dee5a4219a56f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e200_outward/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "2d1c4558b7d37ecb932b407ca869d0a30540874f055fe394fa53c6c57daecc76"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e400_nominal/geometry.json",
+    "size_bytes": 29517,
+    "sha256": "6f0840b77df3bf918050cb27f12e5f4bd678e5c4d02236ff98c2b19cc08ea2ee"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e400_nominal/incidence.npz",
+    "size_bytes": 2377,
+    "sha256": "0d658816fd44b9c45b7df4908518db28d7838f1a4bb622ae93ebf31978d4a4fd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e400_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "1f17ab82ab80bba943ec7eaaf893d22f406ce28c2947be3565a0d9f2f3b716ac"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e400_outward/geometry.json",
+    "size_bytes": 41751,
+    "sha256": "fc502d143279549811e4f795b220c8ca2d5a09c1e8e0ad5f7bf005b120d4bef7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e400_outward/incidence.npz",
+    "size_bytes": 2377,
+    "sha256": "0d658816fd44b9c45b7df4908518db28d7838f1a4bb622ae93ebf31978d4a4fd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e400_outward/solver_summary.json",
+    "size_bytes": 620,
+    "sha256": "cc63364d81a4c35951ddfc7331178c6e3c4315df970098938fb97c05e574df10"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e800_nominal/geometry.json",
+    "size_bytes": 30347,
+    "sha256": "d2a8c0c6ac21dca61d7ea06a38a10c464a6d9026c2ba6d70939cff18baeccfcd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e800_nominal/incidence.npz",
+    "size_bytes": 2633,
+    "sha256": "0acc11e8d1cf9d7331f03009a77e3b2f885ad744ba31f0d7f10ecff708b55f30"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e800_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "188c20f5f1955681ee7e4a2053239343b5839d011c8b374bfc375b60d2730735"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e800_outward/geometry.json",
+    "size_bytes": 41342,
+    "sha256": "593dc136e2304bc4a428e75a8a9453411a01bb0d23c7a80de56e29042ce95440"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e800_outward/incidence.npz",
+    "size_bytes": 2633,
+    "sha256": "0acc11e8d1cf9d7331f03009a77e3b2f885ad744ba31f0d7f10ecff708b55f30"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Dianchi_d800_e800_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "bb1d94d854da12df816d926c6181ac0cdf959490095dfdc4ea0c3ab7c95c6c08"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e0_nominal/geometry.json",
+    "size_bytes": 21990,
+    "sha256": "57c5d9c499ecffa69781ca25f8f94e00e48909601a7fd31d1e8d4006f41fbfb4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e0_nominal/incidence.npz",
+    "size_bytes": 4367,
+    "sha256": "2f6a4454be680cfebc26cd0663a5642ac410462344056db5f32fe07dc74a91ba"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e0_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "effc6f8e0b6eefa955833fdcb9b14dd24da34577fbc70e83e858f7aa904deb9a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e0_outward/geometry.json",
+    "size_bytes": 28945,
+    "sha256": "7d6192778cfacd11e6d447775e29a9d52d1907a32a3aecb03fd260268e974dfd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e0_outward/incidence.npz",
+    "size_bytes": 4367,
+    "sha256": "2f6a4454be680cfebc26cd0663a5642ac410462344056db5f32fe07dc74a91ba"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "f4d3306352e2e18147803e0d4409bb282e4ad3d1d73083b8d87fe749f1de671b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e200_nominal/geometry.json",
+    "size_bytes": 23165,
+    "sha256": "782665de5537166f64ff7d2c2b32dd698402bd1b28e71a6e567b1ced7348c38a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e200_nominal/incidence.npz",
+    "size_bytes": 5035,
+    "sha256": "89c6ea56ba75cbaf2f74641913e83512badcc4eccbf1fdcadb816b652fd0f4a2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e200_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "6d818fba9a03ea2a54b61499eaca96acae587d92e8f662e1b3752d8000d04a14"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e200_outward/geometry.json",
+    "size_bytes": 30001,
+    "sha256": "c26cd79e03db21aea222b1478d2e84e4f8edccee5089a0d9b0ef1dc97468e4e4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e200_outward/incidence.npz",
+    "size_bytes": 5035,
+    "sha256": "89c6ea56ba75cbaf2f74641913e83512badcc4eccbf1fdcadb816b652fd0f4a2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e200_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "3ebe95c319afe6b7186aa31d28bd727a87818caf8b1c6e5dc78cc07569e3f85c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e400_nominal/geometry.json",
+    "size_bytes": 24232,
+    "sha256": "96f48c816fed585d7007a5e9301e7e7974bb3f0247f491e45f2164a9c63a8f63"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e400_nominal/incidence.npz",
+    "size_bytes": 5781,
+    "sha256": "acdd6eb6283da2f358cc5de6fdd1065b7470bef5d4a6761cdfd43217cb642d77"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e400_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "1444468f33dae0ca3dbba9ba0a0192a30e53907d654d480ca93cf55ef1af2dbd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e400_outward/geometry.json",
+    "size_bytes": 30959,
+    "sha256": "d4dbc1586d34f355365669458db80d0c37ec22de5b376ce048538a44077a55c2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e400_outward/incidence.npz",
+    "size_bytes": 5781,
+    "sha256": "acdd6eb6283da2f358cc5de6fdd1065b7470bef5d4a6761cdfd43217cb642d77"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e400_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "ecf5258fa6dfa29da394db744570a01b885da25dd985ddbd40a7294bf4aa02a0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e800_nominal/geometry.json",
+    "size_bytes": 26054,
+    "sha256": "9bf5e6ada5dff67541b862c8f19f57f81a812501694e1c61a25bfa2275722fc2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e800_nominal/incidence.npz",
+    "size_bytes": 7141,
+    "sha256": "8b009b6a29b63640ce6c4080e5176b23ccc7e6bc3b59f27c184c737177d8f0e5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e800_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "16a251c996089d6768d7d2a8a7a24ce8a612f74bc67093dab58274ab8669a232"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e800_outward/geometry.json",
+    "size_bytes": 32722,
+    "sha256": "510e78fd416ba26d859200b87d5bc89eb7ee896e213b4fdc1b8de18b80d428cc"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e800_outward/incidence.npz",
+    "size_bytes": 7141,
+    "sha256": "8b009b6a29b63640ce6c4080e5176b23ccc7e6bc3b59f27c184c737177d8f0e5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d200_e800_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "f9f593791708d959f1b00bb7408c784ab77e361f60872e7c5d9a7629a9993e57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e0_nominal/geometry.json",
+    "size_bytes": 20695,
+    "sha256": "99ca019e3acc78c542339bb58c8c9c16e75ac0109f64653daf158b78fee53a25"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e0_nominal/incidence.npz",
+    "size_bytes": 4194,
+    "sha256": "614cebb9802ea5a3554b5240c73ec4c2bf547791641372c5a95a137552cb6a57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e0_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "dad3197d4f15dfc8385cb0c9f9e5de5f27c26023acc172597de80305d26023a5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e0_outward/geometry.json",
+    "size_bytes": 27650,
+    "sha256": "a417ce1195f046da07867f8fd3ab40693a39d22244bc0bc409512d7d086925ff"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e0_outward/incidence.npz",
+    "size_bytes": 4194,
+    "sha256": "614cebb9802ea5a3554b5240c73ec4c2bf547791641372c5a95a137552cb6a57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "fc0d90e7fb955b37a7bb6e96e3cdc72046807ec775fcc0080154364a80377646"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e200_nominal/geometry.json",
+    "size_bytes": 21756,
+    "sha256": "473cebdf9ee18376306b476afb01d120a4b7a6aedb6dc33a6e70a00dd62fec64"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e200_nominal/incidence.npz",
+    "size_bytes": 4859,
+    "sha256": "d63656eec9b50f4d3c29c9ec78d3fe233fdbb1028c960b45bb1a91875689e087"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e200_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "36e279dc415cecda9a041abf5e3d46b0b8984a9598b1d9ec7bed9e93e98b7d7b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e200_outward/geometry.json",
+    "size_bytes": 28592,
+    "sha256": "83623fc1c8ad24463e1b93f63dc5f808d228fec46e9db6495bea95d4296f7626"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e200_outward/incidence.npz",
+    "size_bytes": 4859,
+    "sha256": "d63656eec9b50f4d3c29c9ec78d3fe233fdbb1028c960b45bb1a91875689e087"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e200_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "67402b248c7c44901396e17fa957d16cbd1944b9e445d0a80493d57768e08e54"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e400_nominal/geometry.json",
+    "size_bytes": 22947,
+    "sha256": "1ab1d352203b90dd12f8dfeb7e693cc315c6ef4d98f12b240c737a2bb0fcfab2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e400_nominal/incidence.npz",
+    "size_bytes": 5538,
+    "sha256": "160e9bc5c935a26460f26bce9913083c67f1e70ac0c35a4b88e9a5456e1f104a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e400_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "8eedfdb63e30d5a69eb1bc783ae734be6b5195581796f4e5d22637836a58b071"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e400_outward/geometry.json",
+    "size_bytes": 29674,
+    "sha256": "81c4e376c3ae97b50c4fb591b4f497ff536fcd1d1abe23dd5e92a53a96b485f7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e400_outward/incidence.npz",
+    "size_bytes": 5544,
+    "sha256": "b2709c7a76303a5ef709f5d9170a28a945c5d9a81dd70b569e8c73ce218af39d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e400_outward/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "b33de3ee05699636f6884bdbf49bd73eee992180fcd6438d3aed846dffd5589a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e800_nominal/geometry.json",
+    "size_bytes": 24679,
+    "sha256": "d0e6f5ab5ec6206bce26102db509d6b34268d7fec5aa4337c7183ede74242714"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e800_nominal/incidence.npz",
+    "size_bytes": 6974,
+    "sha256": "f5ac8c3a8b2561b627839fabdb68f2a3dacf9114516c0c2266b7a2a8b716a995"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e800_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "95d914a47fc1e803189f43de26bc4d25662bba336430839ebd7e82a0cdda223b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e800_outward/geometry.json",
+    "size_bytes": 31347,
+    "sha256": "4ce673f10c8c572e199249dbd1995991f167151086bfd45dc2d42881ff3c223d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e800_outward/incidence.npz",
+    "size_bytes": 6974,
+    "sha256": "f5ac8c3a8b2561b627839fabdb68f2a3dacf9114516c0c2266b7a2a8b716a995"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d600_e800_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "fde152c488e563c8c5be0d854f7c852de082fbfac147edab0cf5e86c7032064d"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e0_nominal/geometry.json",
+    "size_bytes": 20241,
+    "sha256": "d33c5bccd8e47c46840f10166cb9dc34773cc34aac60c9c0e1355c21d4f00b86"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e0_nominal/incidence.npz",
+    "size_bytes": 2050,
+    "sha256": "5f926ad1ba17fb7d95e5c50ff78a09b42926cc5782a4ec0486017c0b8ca8b83e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e0_nominal/solver_summary.json",
+    "size_bytes": 613,
+    "sha256": "0add403f8de5fcccb00b069fe5d6cfe48d47fedffddd8f34677bda5587977b88"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e0_outward/geometry.json",
+    "size_bytes": 27196,
+    "sha256": "8ea250c2f067bfd23993b60b3d4c317d7db17f517cdf91261f1cc0a1343de5c1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e0_outward/incidence.npz",
+    "size_bytes": 2050,
+    "sha256": "5f926ad1ba17fb7d95e5c50ff78a09b42926cc5782a4ec0486017c0b8ca8b83e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e0_outward/solver_summary.json",
+    "size_bytes": 613,
+    "sha256": "0f37a0e1eb4b7312f8fa58f9aca074dc7c8f8b6360f0b5a218b942a60284a0a5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e200_nominal/geometry.json",
+    "size_bytes": 20918,
+    "sha256": "25f199ee48a3f5af9b686bdc864ef032aebe5ab781a2485f4893a11f59e164dd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e200_nominal/incidence.npz",
+    "size_bytes": 2152,
+    "sha256": "df71b57a12cf51817b213a8b9fe6b670fb5b24e568c8ac01cd20d273ea993b57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e200_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "8b78315f19d9ac1de87d05709bce88c454944eb0ce2457b0a1fa390b06c4631b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e200_outward/geometry.json",
+    "size_bytes": 27754,
+    "sha256": "bf12da7b62df63d16e6964cac93d5828f2b0be049ba77fa6bdbfabb1ab21a826"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e200_outward/incidence.npz",
+    "size_bytes": 2152,
+    "sha256": "df71b57a12cf51817b213a8b9fe6b670fb5b24e568c8ac01cd20d273ea993b57"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e200_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "e350779eedc7137f7c99e2704fc93d49cedfd3c3b53b9407a4f4b205bca69fde"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e400_nominal/geometry.json",
+    "size_bytes": 22225,
+    "sha256": "74f6ff113d5d70a62202c71353eba3a7647c31f5044c71122b6f622f5a707501"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e400_nominal/incidence.npz",
+    "size_bytes": 2303,
+    "sha256": "a1744b8bcb29382204884d82339faef6127917afcefcf2bee208c8bcb231d9b1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e400_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "3cb3b9824c65eb8dd90522adab4f183ff3f765f842d3a444b37ddabe6c1c2978"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e400_outward/geometry.json",
+    "size_bytes": 28952,
+    "sha256": "15746be8e8a6017c86c4f54d503ccd479b74b7478f88a3c88428d092cc9eebb7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e400_outward/incidence.npz",
+    "size_bytes": 2303,
+    "sha256": "a1744b8bcb29382204884d82339faef6127917afcefcf2bee208c8bcb231d9b1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "a63865e0e52338026dca6f3d8af5f44e8299aaad28c6e359f4e6f3b2db5bd345"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e800_nominal/geometry.json",
+    "size_bytes": 24241,
+    "sha256": "930071d82c5d9284f19ebb99d442289f353fc358e14fea060595cff814688243"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e800_nominal/incidence.npz",
+    "size_bytes": 2538,
+    "sha256": "4f9fee1d1499ae50ab2d5beb4a3ecded45688beeb803d591c4e52c9cfe4d831e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e800_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "d1f99d5d4f3e691dd6e4628a723f6a16a66c966b1ffc30f0e8d133172c9cd0bd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e800_outward/geometry.json",
+    "size_bytes": 30909,
+    "sha256": "989dff50accc1ac39f5a850b9c8618e6cdd6e3a03d219b865067f16fe1c03ad5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e800_outward/incidence.npz",
+    "size_bytes": 2538,
+    "sha256": "4f9fee1d1499ae50ab2d5beb4a3ecded45688beeb803d591c4e52c9cfe4d831e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Erhai_d800_e800_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "369c572985abb9d27a20a3f9605576e5c207e1075927e1d22df7dca1d27a4eca"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e0_nominal/geometry.json",
+    "size_bytes": 14842,
+    "sha256": "cbfdc5f882b2155dd2b2c30ec7e65232688d4c46cc7ce9315aeb8e13a6a96c6e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e0_nominal/incidence.npz",
+    "size_bytes": 3378,
+    "sha256": "57eed22a78adafe88c036cf54f06b5716805b0ed4c5becbdb9df375777ee5567"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e0_nominal/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "80f9fcb717cbe1aa8daffba1234249145009c190d16da6f88813a461d8836f3f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e0_outward/geometry.json",
+    "size_bytes": 18767,
+    "sha256": "5807b0a3d2cd5591a01d7a9acb70607880f8e627a9b9ff60384c0ba02577becd"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e0_outward/incidence.npz",
+    "size_bytes": 3378,
+    "sha256": "57eed22a78adafe88c036cf54f06b5716805b0ed4c5becbdb9df375777ee5567"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e0_outward/solver_summary.json",
+    "size_bytes": 615,
+    "sha256": "fa7656a8985f455d3b829e1d7a64052ecf0d10f90651d79fc30cec7a8ad6dbfa"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e200_nominal/geometry.json",
+    "size_bytes": 15857,
+    "sha256": "9dde3a60cd37d0a17f30b45039a4d4caf7d5ac77bbaf993ed84ad2f49c57a872"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e200_nominal/incidence.npz",
+    "size_bytes": 4030,
+    "sha256": "8d46c701fcf240468d21e6c9579f131f3c2263389afb388cc64cc895d45d7928"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e200_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "94bca28957ee66cedd91902b77faec26c82bd25f3e9eddcf79c412ac113fc244"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e200_outward/geometry.json",
+    "size_bytes": 19799,
+    "sha256": "b09079e29bb855d8e5eae03068c34871086ab6f491e5e6d6a246890e8baec8f8"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e200_outward/incidence.npz",
+    "size_bytes": 4030,
+    "sha256": "8d46c701fcf240468d21e6c9579f131f3c2263389afb388cc64cc895d45d7928"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e200_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "9407f5d836e9081a32ca87e9321c0b4ee460a5d2c36697eccf1732c694784a43"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e400_nominal/geometry.json",
+    "size_bytes": 16537,
+    "sha256": "743f84ede565b9cb3d67457ec92e075480bd83d63b2b834e0fb98bba6003ab06"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e400_nominal/incidence.npz",
+    "size_bytes": 4488,
+    "sha256": "11657b52b6394ef5a5d7b1b9f84a14bc927c76a935d83725e1a39924577b996c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e400_nominal/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "9626b963963d8b9e8cd543c3ceea14be50ef60ca1858172a7111ab9c7c94efec"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e400_outward/geometry.json",
+    "size_bytes": 20467,
+    "sha256": "b7a8cf6e259417e89f2e08a463c7779e75884298200a25253274ce0ccff3240c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e400_outward/incidence.npz",
+    "size_bytes": 4488,
+    "sha256": "11657b52b6394ef5a5d7b1b9f84a14bc927c76a935d83725e1a39924577b996c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e400_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "ec512c6eb191cd2e77219dbdd132dbabc111620fe846de901516ca685517ccfc"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e800_nominal/geometry.json",
+    "size_bytes": 17617,
+    "sha256": "bb44e99acad2186aeed7ed0491e091221a843900fb028dbaf6b954fa96ed1345"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e800_nominal/incidence.npz",
+    "size_bytes": 5513,
+    "sha256": "5a52e2dd3329d86179f33e07c461a1c1dd81db620320c9f845f269a18515b254"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e800_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "c815e17e855562dab08b6dee00300820341c63ff57d126163a6c00d10fe983e4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e800_outward/geometry.json",
+    "size_bytes": 21538,
+    "sha256": "d166cc4e30199ec0ed5ebf1bfd60be465ac915db90156450002dedfc209e2b0e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e800_outward/incidence.npz",
+    "size_bytes": 5513,
+    "sha256": "5a52e2dd3329d86179f33e07c461a1c1dd81db620320c9f845f269a18515b254"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d200_e800_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "89a40f3f8dc98c30fc2212a17803709c3b7e537815ba1ff9ffea39d82aeddfe7"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e0_nominal/geometry.json",
+    "size_bytes": 13938,
+    "sha256": "fba20cdf703f04eefee0b0682a5845fcb4ae53a4cf979292930f30765369d3c2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e0_nominal/incidence.npz",
+    "size_bytes": 3289,
+    "sha256": "2accdc2d392f789ff71924f2f05024aaaf662c45407f925575fd1362807a2ef6"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e0_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "9bb50a6d86c3de29c26b0bf25b32f0c64108610782e463d0637ae5664bfae3a5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e0_outward/geometry.json",
+    "size_bytes": 17863,
+    "sha256": "d1ea8bff7133699226058730f9abc007746e0e47aef6410257cc9b888efd3d51"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e0_outward/incidence.npz",
+    "size_bytes": 3289,
+    "sha256": "2accdc2d392f789ff71924f2f05024aaaf662c45407f925575fd1362807a2ef6"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "d00d84ca6a5af1275154e979b16a3aabbaf36d7e28fbfde404a489336b20593b"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e200_nominal/geometry.json",
+    "size_bytes": 14727,
+    "sha256": "221f9a809e2aee84ba7f128a5d05b7433ded5074816b9867067f0782af2773e4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e200_nominal/incidence.npz",
+    "size_bytes": 3801,
+    "sha256": "3fb420f9a5532388627aca411a9c2ab888d6475e645dbf617a0424b460ab9d7a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e200_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "2b9ce89f3946a6bfc6ede4e3652746da22650021b9566c519a56e18f003a1b73"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e200_outward/geometry.json",
+    "size_bytes": 18669,
+    "sha256": "4db2547f4cc35490befc90e23af1f3d6ad2d6eacd0bca1ac11a8a82a0895451c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e200_outward/incidence.npz",
+    "size_bytes": 3801,
+    "sha256": "3fb420f9a5532388627aca411a9c2ab888d6475e645dbf617a0424b460ab9d7a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "abb3c38284f6a6debb845eb44e604fa49b8eb47671fe523082b3e6366c8d0c09"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e400_nominal/geometry.json",
+    "size_bytes": 15789,
+    "sha256": "38b1ff71b31afa4154d5e1ec6bc51b1b144b0fb52421362ed6004fb729741e21"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e400_nominal/incidence.npz",
+    "size_bytes": 4461,
+    "sha256": "3f0c582710580488e8c7d5d7eb7a47c94566853cebcc0866fb274b377aee3d7e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e400_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "04fecb946773c5bd65f68e7ee1ce1bef92b67941e3a4a2d11d2ae52481259fb0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e400_outward/geometry.json",
+    "size_bytes": 19719,
+    "sha256": "95ae52b49dbcab6fd3ad99dbbc430712bf39fd35ca911b323b8a9c74bf5c1a5a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e400_outward/incidence.npz",
+    "size_bytes": 4461,
+    "sha256": "3f0c582710580488e8c7d5d7eb7a47c94566853cebcc0866fb274b377aee3d7e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "7cb6ed6a65aa9b70dcfa7e991de177540d64ac52480ce64ce96a36b3bf29a930"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e800_nominal/geometry.json",
+    "size_bytes": 16846,
+    "sha256": "61e1d576efd87394d265fd671e20c83c4d4d0830153c18647e7a435b86a704bf"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e800_nominal/incidence.npz",
+    "size_bytes": 5380,
+    "sha256": "669c7a4dc772095d43dce7a98436aaf71446b0495b7a1b332a577f1fd3487185"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e800_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "8c1a5f3fecc5324c881a4a1984230c35071c2da11bb74d025cad6ecb24268bb5"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e800_outward/geometry.json",
+    "size_bytes": 20767,
+    "sha256": "c444016adfa27cac31f0ece066f8bbc33dfb6c01cadbd0ed0141c591ee2cf48c"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e800_outward/incidence.npz",
+    "size_bytes": 5380,
+    "sha256": "669c7a4dc772095d43dce7a98436aaf71446b0495b7a1b332a577f1fd3487185"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d600_e800_outward/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "e6972a316db7b2b74fd1588d1517c16d04d2d3fa11030ad8166c32bff125d1c2"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e0_nominal/geometry.json",
+    "size_bytes": 13416,
+    "sha256": "c6cd7647ddfa11183349f0e22de9e8eec17995898514c566d4991a2f4b5063c1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e0_nominal/incidence.npz",
+    "size_bytes": 1716,
+    "sha256": "108b0098a6e4c526b3de9eecd53510d366e005031f0aec9fa31261022580e413"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e0_nominal/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "d5e1e38fed9942184ff08b5596ec408151b58a4f6d358102785ce934bab3b57e"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e0_outward/geometry.json",
+    "size_bytes": 17341,
+    "sha256": "d16f84936a851c4567e906615c5b7eb0dc0f3e8ab1e06d228499fd56b619e57a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e0_outward/incidence.npz",
+    "size_bytes": 1716,
+    "sha256": "108b0098a6e4c526b3de9eecd53510d366e005031f0aec9fa31261022580e413"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e0_outward/solver_summary.json",
+    "size_bytes": 614,
+    "sha256": "10d8e24ff7bbd4511b5758d009530aa19550623d214335f0e1e88df474d89f0a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e200_nominal/geometry.json",
+    "size_bytes": 14266,
+    "sha256": "0a0e6fe25db8d8f4c2585c8f2bd5ddb40038c8d6acad173559e3eb922b9da1da"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e200_nominal/incidence.npz",
+    "size_bytes": 1841,
+    "sha256": "daea1726ff2d715275515cf72e3c01b9c46e0274070d720bf7ffd4e26446d489"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e200_nominal/solver_summary.json",
+    "size_bytes": 616,
+    "sha256": "a949bd75bd5dea3d92ffb3f82be30da7b8ddc38ca4949bfeaa6e14dc1c479de9"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e200_outward/geometry.json",
+    "size_bytes": 18208,
+    "sha256": "6671cd994f12d091511fb37965113e905efc48a0e5e1c7f1abb2e06df5d8af6a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e200_outward/incidence.npz",
+    "size_bytes": 1841,
+    "sha256": "daea1726ff2d715275515cf72e3c01b9c46e0274070d720bf7ffd4e26446d489"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e200_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "4468258d2735b9e4ef188731f45fb9588fca79fae92f269ae233e0fbc6cd3452"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e400_nominal/geometry.json",
+    "size_bytes": 15236,
+    "sha256": "e0e7bd80241e0018ff4d209b993812bf3575cf163402906c5906464f0ba4e526"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e400_nominal/incidence.npz",
+    "size_bytes": 1986,
+    "sha256": "1884f894a5a33eeb98cff9d680e95e02aa7cdb2612f7354bdfbcd61336f7d3a4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e400_nominal/solver_summary.json",
+    "size_bytes": 619,
+    "sha256": "8b657d913c9885ae4cdfd6bdf83619300bd4364b26f947798d3cf11c2f773a3f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e400_outward/geometry.json",
+    "size_bytes": 19166,
+    "sha256": "1ca619e6121997fc24456a6d2efcef6abdc01144145b1ae649647ec599fb8dc1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e400_outward/incidence.npz",
+    "size_bytes": 1986,
+    "sha256": "1884f894a5a33eeb98cff9d680e95e02aa7cdb2612f7354bdfbcd61336f7d3a4"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e400_outward/solver_summary.json",
+    "size_bytes": 618,
+    "sha256": "d11538a1455854ef3b8be6c1812b88c955255b4a50aa842b759770df8dcb79d0"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e800_nominal/geometry.json",
+    "size_bytes": 16726,
+    "sha256": "e6e3cacc9dad3925354fd8e1e062c800336d0a0942adf7947fd62ffd0c59dd86"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e800_nominal/incidence.npz",
+    "size_bytes": 2185,
+    "sha256": "3961140dd74e0df1f457b40a1b6360fe8e4e5dad0beb1e0829aeca5dd6d0f2ca"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e800_nominal/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "915c7cbadcf00e39f6b5567140cc1a1000fddd43b21723d529277cc02a8f38e1"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e800_outward/geometry.json",
+    "size_bytes": 20647,
+    "sha256": "db62b18c3791a563b1ce50dfc7b8a1895cafc58ae36f661a46343fda2264e48f"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e800_outward/incidence.npz",
+    "size_bytes": 2185,
+    "sha256": "3961140dd74e0df1f457b40a1b6360fe8e4e5dad0beb1e0829aeca5dd6d0f2ca"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/Fuxian_d800_e800_outward/solver_summary.json",
+    "size_bytes": 617,
+    "sha256": "2c2ffe6eb528be221146b043ff7e2f22c0dbadfbc0567fe0b2d455a9bb6cc63a"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/audit.csv",
+    "size_bytes": 17693,
+    "sha256": "1e0046aba609e8b4fc1fbf58b45fd736702b6cd2a258be39fb83195803cc27c9"
+  },
+  {
+    "path": "Online_Resource_1/audit/historical_rerun/environment.json",
+    "size_bytes": 203,
+    "sha256": "d934e355480eae964619b82a70e464947ac6462efa8b96e76cf4d5a1ded27ed3"
+  },
+  {
+    "path": "Online_Resource_1/audit/section6_reconciliation.json",
+    "size_bytes": 23050,
+    "sha256": "8f10979dee071d3e6d62e08d5915d00a4612983ae5b110d95de162830401042d"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_mndwi_across_dates_Dianchi.json",
+    "size_bytes": 519,
+    "sha256": "9751f15b87c55eb268ccae293cff7fcda99e32e60aecff6c33740bf2033cff95"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_mndwi_across_dates_Erhai.json",
+    "size_bytes": 503,
+    "sha256": "b8a738f7629388f0c1c6d990e92b73cea1174412dfd260d4b45568da2714c380"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_mndwi_across_dates_Fuxian.json",
+    "size_bytes": 505,
+    "sha256": "ef189cf7f123852b59ac2f4713a7c85bf94860b011d85011b83cb04834a1c0d4"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_mndwi_primary_hydrolakes_Dianchi.json",
+    "size_bytes": 509,
+    "sha256": "df9912203ce435db0ae82d4163e109d5523544066a355b2b4bce9a9b82616787"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_mndwi_primary_hydrolakes_Erhai.json",
+    "size_bytes": 489,
+    "sha256": "8dccdc2f8b2969a7f3014e633c054d3f2353caa5d714ecd5cf91dcd34f92ce9d"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_mndwi_primary_hydrolakes_Fuxian.json",
+    "size_bytes": 494,
+    "sha256": "c22225d3233e7c81b2b31fa895e940ac955dc20869d58deece3fc93bb9498e25"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_across_dates_Dianchi.json",
+    "size_bytes": 494,
+    "sha256": "bd545a1576fc336fce62f73071f108fd518ff16524eed72c5a9e30cdb6984335"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_across_dates_Erhai.json",
+    "size_bytes": 492,
+    "sha256": "f161759365c128567143476bb714b3dc29e0a460f787e492a95c2d78905f7843"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_across_dates_Fuxian.json",
+    "size_bytes": 489,
+    "sha256": "c3f8b67fe08c6974994c462ac18503f1c1acee141f3850f7146b31cd00a63056"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_mndwi_independent_Dianchi.json",
+    "size_bytes": 519,
+    "sha256": "933f18e181eceff08d3a830edb112809d28dfcaf9052db1c8202203168a89c5b"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_mndwi_independent_Erhai.json",
+    "size_bytes": 501,
+    "sha256": "6fdc96d45afdfbf3810968c3408c06df3b45ce483e7de8e9bba3dbf1b3ac4a2a"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_mndwi_independent_Fuxian.json",
+    "size_bytes": 499,
+    "sha256": "a2564da43d506acfd35fbf1dc170e41563693806d97f434ac2baf1792df7b8fe"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_mndwi_primary_Dianchi.json",
+    "size_bytes": 497,
+    "sha256": "e131eef35f9def9400d71de301f332975c49a55f45c14a4235189dede30ca21e"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_mndwi_primary_Erhai.json",
+    "size_bytes": 492,
+    "sha256": "8e1c6b839907c1a0edfc7f6f4a15654700be93dc543f32b4559f35cf6e6615fc"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_mndwi_primary_Fuxian.json",
+    "size_bytes": 494,
+    "sha256": "1e366c9fa5d351a9127f5a96028ff8a3c019af66cb0576d1a0d8dd83e4fe67d8"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_primary_hydrolakes_Dianchi.json",
+    "size_bytes": 505,
+    "sha256": "3f334b46bb39bbfd31ca71f1faea832fb111be569425795ba26461b5a0556982"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_primary_hydrolakes_Erhai.json",
+    "size_bytes": 486,
+    "sha256": "ed3735c926706c786fbef30918e2183b12e5fdda498e8035367d1e32fc42c171"
+  },
+  {
+    "path": "Online_Resource_1/audit/shoreline_reference/ref_ndwi_primary_hydrolakes_Fuxian.json",
+    "size_bytes": 488,
+    "sha256": "0d0af50eba9058f314f10a8ea92a688847c27483dce24fdadc4379c835d38741"
+  },
+  {
+    "path": "Online_Resource_1/audit/simplification_audit.json",
+    "size_bytes": 514,
+    "sha256": "8ca8e1041d9e94e452cd248b0f5f485e7d9e5b239f467f88914d2f22636773b0"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/containment_summary.json",
+    "size_bytes": 30596,
+    "sha256": "673e95a30fc89f89770c892ea93b9013874a42d9d2340af74183bb01889d812d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/originals_manifest.json",
+    "size_bytes": 359300,
+    "sha256": "5165d7c4d1892c928a34fb6aa76295087195f98bde9396456f311b5624f4cfb9"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0128_sched.json",
+    "size_bytes": 8351,
+    "sha256": "23f7898e81f11a219e26a289a6daf5c19fce8ef4da00cc097657d29153448721"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0128_shoreline.geojson",
+    "size_bytes": 40707,
+    "sha256": "8aaabfc1cf92cccd7393e88f80ac32f827d70f3b3d7c1902653a77a9c86db432"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0259_sched.json",
+    "size_bytes": 4511,
+    "sha256": "db299f12cd879803a11cd08cd7a408bfb6d9962dd36191da655947babc90f9f3"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0259_shoreline.geojson",
+    "size_bytes": 24739,
+    "sha256": "5f59a089ee1e2257cd543369fbd5c65636becfc85154ee20a23b0d2bd0d3db72"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0261_sched.json",
+    "size_bytes": 2082,
+    "sha256": "2c32e403ec645e84cef878a8ef633db3a14769776bbc5aa4c55d59b9d7faabcd"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0261_shoreline.geojson",
+    "size_bytes": 20922,
+    "sha256": "b8ba08dd021992e87ebaa392de3f87cb4beb9149f83e6e72523d8bac6616be2d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0262_sched.json",
+    "size_bytes": 37773,
+    "sha256": "c0869caa4a27b71a609004379631cde41f52e172e84e3e6c2574a18eca422bbf"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0262_shoreline.geojson",
+    "size_bytes": 184820,
+    "sha256": "1f107015394abfa793b8a1da8042cf9dd428efcaff6d717547836a9cbb83e37d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0411_sched.json",
+    "size_bytes": 2094,
+    "sha256": "5f65f169ebe78af00f3ba746034b0c02c3c16271017f2615c55c5cec50a66162"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0411_shoreline.geojson",
+    "size_bytes": 15287,
+    "sha256": "704faf36ebfc0d4e43bd7274f22f26453fb246f517a9af5a62c74cb8d769e5ef"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0414_sched.json",
+    "size_bytes": 2369,
+    "sha256": "d6f1b8121ca00d32c151972984579397c994c8d9d5251d8f0cfa02d5e16adfdd"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0414_shoreline.geojson",
+    "size_bytes": 12726,
+    "sha256": "368e0f56a6fdd020d92ea6d78c317e9b895015f3cfef7d82b2bc21f6fe18824e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0518_sched.json",
+    "size_bytes": 1808,
+    "sha256": "5177e09e021f4a8ff729c0364039db36afa9840f1a7ecf6a6b2173f7605eb667"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0518_shoreline.geojson",
+    "size_bytes": 12692,
+    "sha256": "2e4de01eb299eb3037962fc30be626c7dadba6fe816e0af647f482926aee1752"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0622_sched.json",
+    "size_bytes": 2213,
+    "sha256": "a6e0632545980e1d50919c4312a02bc77737223fc027303ee84fdd3e68264355"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0622_shoreline.geojson",
+    "size_bytes": 39922,
+    "sha256": "4fd8b634658269cf97c54dec6fc95613303cd4f2f3beca2eff7f04118f24f31e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0683_sched.json",
+    "size_bytes": 4260,
+    "sha256": "350f9a2620a24e4dc733ea934615c87a5f1b007fab858132482be87628ec166e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0683_shoreline.geojson",
+    "size_bytes": 96417,
+    "sha256": "7830a86d76703421fc9dbf7cb0ce7ab165b62c6d780ad6f612eda9175d75eec4"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0704_sched.json",
+    "size_bytes": 16310,
+    "sha256": "2df61709d22f1ae97c6180c0720f43d1c35887a044cb0229f963be2790d1af6d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0704_shoreline.geojson",
+    "size_bytes": 88924,
+    "sha256": "14a792e9364d5b6d4411ade8c2f068e3471ad6fc55e42426541b3a8c69b1f4db"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0715_sched.json",
+    "size_bytes": 3201,
+    "sha256": "620fbbf0c9a7fd28fc3dca1ca54154a1fb47c6a4b016879824f9ff052d75e43b"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0715_shoreline.geojson",
+    "size_bytes": 40361,
+    "sha256": "bab61617277cbe0b702e7fe485e82e326d163e851d7ecf3fe25c2e44521a3345"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0725_sched.json",
+    "size_bytes": 4208,
+    "sha256": "b283cfce6742c5d16cb48f3444dfc3d634266872751a87da11628eb179d2f6a7"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0725_shoreline.geojson",
+    "size_bytes": 36880,
+    "sha256": "576a800cb5741f751fd5a5e742ba12bc26330365054303fc176041a0e986b6eb"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0729_sched.json",
+    "size_bytes": 2744,
+    "sha256": "3a5591d030d24aeb9751e7e32f657833adcdb4950ca37c53df92b81449c764d3"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0729_shoreline.geojson",
+    "size_bytes": 20928,
+    "sha256": "9318a2bd2b76929b435b7c1c49fd02b1e0ef636b918a8ba095b4a9bf5bba0961"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0749_sched.json",
+    "size_bytes": 4242,
+    "sha256": "a0873138c1d06c13a1c0645955c357c741ebc9bd929d2ef7259436f37704fa57"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0749_shoreline.geojson",
+    "size_bytes": 26786,
+    "sha256": "4c68992096d9ffb6f913b37560cdeb7a7d048aa67b270002b2685ad8c6e16169"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0789_sched.json",
+    "size_bytes": 12761,
+    "sha256": "e7dfd5054e5b7db9af7db58309d02815160da9625391a0dc0477b0a383afc230"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0789_shoreline.geojson",
+    "size_bytes": 52424,
+    "sha256": "a9b5c8b869bf8d7b740155c2a65608608043711ef048e31aaf9d14cca829422e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0795_sched.json",
+    "size_bytes": 21457,
+    "sha256": "ec9cc17d61d883d75283bffe64897c970f7ecf7d3fb7375e5bc476d39e6a5755"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0795_shoreline.geojson",
+    "size_bytes": 55408,
+    "sha256": "2973f5c7908970841029a0b68b50c41b49b83c297a139dbb0e9045f9e54c0685"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0796_sched.json",
+    "size_bytes": 14232,
+    "sha256": "2045990690e0adb4e825a204b6b0b872d774f34bcac291bbc496acbc90512b1f"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0796_shoreline.geojson",
+    "size_bytes": 47782,
+    "sha256": "5e1dfe7ad406586b0e7e141cc355ef89d8de8ecd79b62e566eea01339a3284ef"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0799_sched.json",
+    "size_bytes": 19768,
+    "sha256": "104cc1c8573f07819f46b78e18f41c1d431e03ce2155fffd1b6041f2aac3021a"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0799_shoreline.geojson",
+    "size_bytes": 67178,
+    "sha256": "0270997fc821641f2f8b8076fdae66e3a3345726944aea685474de2c3334c404"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0801_sched.json",
+    "size_bytes": 21940,
+    "sha256": "bef85b214fbade96ff91d1ea2c700fd88462bac246554a0dcdc270f87949035c"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0801_shoreline.geojson",
+    "size_bytes": 95776,
+    "sha256": "393e41da1cc8cba01c736932670f3bd5a098965ad20c74a3e296eb037783627d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0837_sched.json",
+    "size_bytes": 16398,
+    "sha256": "380e56116dcd745d7c4aa308c8d80f25acfcc2f428dd45f251fef3fa181edf5c"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0837_shoreline.geojson",
+    "size_bytes": 49122,
+    "sha256": "8b231b7fd7e9fa69ba2f3d9a5197f0407e00865b7cebdbc599aa65100f1f730d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0858_sched.json",
+    "size_bytes": 24545,
+    "sha256": "0423634bad78f957ea938905632c6de68ccbba8e0cba5ca311b76d345f733c9d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0858_shoreline.geojson",
+    "size_bytes": 77201,
+    "sha256": "5b6d82fc8400a102167993743e0933475082cff3fad10a9dc11e0ee43ece0764"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0887_sched.json",
+    "size_bytes": 19116,
+    "sha256": "a827be488ab0c11a5f7b1466bfc580203ce4c88f9e9ceb08c162333ac979d981"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0887_shoreline.geojson",
+    "size_bytes": 142383,
+    "sha256": "34870b2e9e372a5378d23a1885667113ff81b5894c92b085b1a15893622b2e28"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0910_sched.json",
+    "size_bytes": 3263,
+    "sha256": "3abb52348ee2422f9658e8a1e10feb8f101bd9f3a4a93fd1f59e27b46db09266"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0910_shoreline.geojson",
+    "size_bytes": 60836,
+    "sha256": "5aafb78c458be32dd99617329fb1406dfba36a80ea2b8b667d6a7396ae1faf0c"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0945_sched.json",
+    "size_bytes": 2961,
+    "sha256": "55782f8351ca2c9c8020d3d61611bde8c756290af5e81d014ce5f17e9dec0883"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P0945_shoreline.geojson",
+    "size_bytes": 14644,
+    "sha256": "125ee2fc2f370beb30eef9add497d572159e60398efa01249df45b98289ed21e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1022_sched.json",
+    "size_bytes": 2087,
+    "sha256": "009790ab91a2a4cdc1bd29ac109a4010a50fb980ca26770d99c9823de8af32eb"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1022_shoreline.geojson",
+    "size_bytes": 11429,
+    "sha256": "61e87f7c615b6bef59e9dcb58effe779d5996d09a90ba02edd8b9406f32686a1"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1029_sched.json",
+    "size_bytes": 2219,
+    "sha256": "e0e3fd7df60ca8b5408b7f78a93854f9c2978ccc11c80e835465c8bbfca174e6"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1029_shoreline.geojson",
+    "size_bytes": 11617,
+    "sha256": "42d5e4962cdfd7678c72f24b7c23ca1c6bca6068a25ad3950421eb3b6a756c49"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1377_sched.json",
+    "size_bytes": 6650,
+    "sha256": "0c8076eb17d62a1513ab8a3d7ea58d107828a576dfef94532b2ee7a620c79ad3"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1377_shoreline.geojson",
+    "size_bytes": 138261,
+    "sha256": "f21fe2f2a2370e38a4b2c1c914042c906c37e2591957cb9e712657536ba74743"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1429_sched.json",
+    "size_bytes": 6563,
+    "sha256": "90740c19e92c5e43f292031146869e691773fd9fea1316e7e2d524e2e00ced17"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P1429_shoreline.geojson",
+    "size_bytes": 46622,
+    "sha256": "35a897c59bf34d957e58ef46bf6e6c1c86a5ea02c48b5c5a61072cae09605334"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2285_sched.json",
+    "size_bytes": 12011,
+    "sha256": "4db988d414878c649300e39155bd54f39c04ff625cf851aba00c5640e46cb553"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2285_shoreline.geojson",
+    "size_bytes": 28681,
+    "sha256": "0acf9b454b39472a652393934fe0b9eb20cc6662fd4b56995af9f4da6e748219"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2286_sched.json",
+    "size_bytes": 4530,
+    "sha256": "22e75cb9a23d21a055d62a2c21b36a0cf159bbfe063a4170ce0472e68cea5372"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2286_shoreline.geojson",
+    "size_bytes": 35125,
+    "sha256": "123981c0f6b0f222cc8e3f605d14d6ef8fcb6d6ee371a9beb57502d54d0b8b2a"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2310_sched.json",
+    "size_bytes": 1314,
+    "sha256": "25a77529e256365b32660f720a7271c7c595ab8875d529c90453ae614bf8b024"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2310_shoreline.geojson",
+    "size_bytes": 1914,
+    "sha256": "5b43d18ca38a544d2d78a4ad17cdb6820b0e715269f2d6e5b194dba8a7661421"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2322_sched.json",
+    "size_bytes": 1574,
+    "sha256": "59e8bcaccab63da2774b19ffb066fc87092f35d49da5426304ee03770c3e90c4"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2322_shoreline.geojson",
+    "size_bytes": 9114,
+    "sha256": "0473c9764e2f8805a1ced1f7c16008ba944b8d708657a192edab5b78ff2daf1a"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2337_sched.json",
+    "size_bytes": 4256,
+    "sha256": "383a772b1e02a6006133ac59e94a18347047b771dd7f19d22e68b17904795f5a"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2337_shoreline.geojson",
+    "size_bytes": 126692,
+    "sha256": "0ae7d712d3dafaa91853cbb07288ef95d9d2abad859b4f04fc0f96e7922770d2"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2351_sched.json",
+    "size_bytes": 2420,
+    "sha256": "ef92b2fe0fae0f0a5d01331ac82b1a8f8f9ff0ff29b23431d37e92a910ad82a1"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2351_shoreline.geojson",
+    "size_bytes": 30690,
+    "sha256": "ba60344650a3fba172ce838d63561145c07a364694c101a0e30230d29f41a17b"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2363_sched.json",
+    "size_bytes": 2997,
+    "sha256": "bd543d63316f514669782ff18a37c1bb4e68072a55ed1796579cec82f7a63777"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2363_shoreline.geojson",
+    "size_bytes": 101308,
+    "sha256": "283e0426fd144ad6fb0fef2f3473e1cba48c20a84f1458b8f3b9dec5d293020b"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2365_sched.json",
+    "size_bytes": 3174,
+    "sha256": "44bb0c7f7034dbfa422b8aea4d48d2bf61742499c07733733167a817575e591e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2365_shoreline.geojson",
+    "size_bytes": 16296,
+    "sha256": "9cab293b64bff81e0b619316bb266ad98004870c0a42c5280749c38803e3baec"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2385_sched.json",
+    "size_bytes": 2425,
+    "sha256": "d65e032a61b75c80858420f5ed95f675ee78f9f5c574722012a679c4b53d857c"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2385_shoreline.geojson",
+    "size_bytes": 57304,
+    "sha256": "91c14a97c46f42bc9e0f1ea21dc58168094edcc13b4a4caa8bb27dba92a669de"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2393_sched.json",
+    "size_bytes": 2328,
+    "sha256": "4fe6341bcdc2408a1ff7087a718a929e285643bcab8659b37fdb958ecb53b53e"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2393_shoreline.geojson",
+    "size_bytes": 6604,
+    "sha256": "04cbbe5f8f8a0b99879033e033ed74d6ae3e470e76e82ba0d754da00b1707cea"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2404_sched.json",
+    "size_bytes": 7537,
+    "sha256": "9225c8922cbc0e31954f5df18e6dd61f123f0b3dee7763c5b73c63615218d166"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2404_shoreline.geojson",
+    "size_bytes": 109354,
+    "sha256": "e7b41c5d4d5a9c7872a42b39cf02df6c07a2290a781131831964e6215c1de7a8"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2695_sched.json",
+    "size_bytes": 4339,
+    "sha256": "e5897d82ccbfebf4bedde16b08ff4d21a6383ef6fc5b3efb3d814985b0634100"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2695_shoreline.geojson",
+    "size_bytes": 48238,
+    "sha256": "9ed36878b33ff4f14e048376856a07a34a12d352be59908a980514d1cfc78eab"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2701_sched.json",
+    "size_bytes": 6843,
+    "sha256": "b28c6b51e0eeb1f6572ba7d96b426a3a1c4e9059d3cb1799dbd902cc4bfdc3b0"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2701_shoreline.geojson",
+    "size_bytes": 183201,
+    "sha256": "4249c2a9ecf61cc0b1ab72c595b5984965cd1ebd514c6dd4effd00e4b57c6dc5"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2709_sched.json",
+    "size_bytes": 4792,
+    "sha256": "5b3dd5e057a010f52b8dad45c37358842e89d5817c29485e816ec2af18f9239a"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2709_shoreline.geojson",
+    "size_bytes": 83208,
+    "sha256": "224f384cde260b0a6c42f2ccc180b092649bf7e18518f0936b0b3112b71c5e09"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2714_sched.json",
+    "size_bytes": 4629,
+    "sha256": "99b853920770a323f8409e30ad88bd4301c0b3fbefb8da93800675b485dfe59d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2714_shoreline.geojson",
+    "size_bytes": 134656,
+    "sha256": "f26a95974277399496edbf9ea0c61a9178b67039c0740a8c34e006f949c33fb1"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2718_sched.json",
+    "size_bytes": 4922,
+    "sha256": "a69dccd012a8e681d82572880740e573d8727afbd146bbbe87b1fbd90c280e22"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2718_shoreline.geojson",
+    "size_bytes": 106647,
+    "sha256": "73e794a89c420ef47679b8079ab37938683498afcc575f72163c9069cf573a4d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2721_sched.json",
+    "size_bytes": 4243,
+    "sha256": "275c8f44822c56a82d740e103dd39908d466635cbaf4ccb37f07ddc3eaa62d04"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2721_shoreline.geojson",
+    "size_bytes": 54876,
+    "sha256": "479a94c8a56baced1d8e7925c86c90faab6a5521fe79198dbc6e0d59c90315f5"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2722_sched.json",
+    "size_bytes": 4068,
+    "sha256": "c23dd8f4573ba53b4bbd862975a6e4a5f1927b3826e3605ec91cd205752646e0"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2722_shoreline.geojson",
+    "size_bytes": 65832,
+    "sha256": "509d3414d280d4f0e7e5b9a584f40e3e067f1a3ee03ff108e5c16bc5eb5a198f"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2724_sched.json",
+    "size_bytes": 6149,
+    "sha256": "465010542d680b9855415a9d57d9bb5a94a2d49a4bb6e71cbb2f06267880ffcf"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2724_shoreline.geojson",
+    "size_bytes": 256731,
+    "sha256": "c00ee587b1f53a2b2a8e809067e1ced22b45b518a2f44dd75bfbef9235d55e85"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2726_sched.json",
+    "size_bytes": 22119,
+    "sha256": "3483e556ff1eeb88e5cba1b1af87070cba22ed0352002b89e9d313ee5151869b"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2726_shoreline.geojson",
+    "size_bytes": 89772,
+    "sha256": "220e28c03d6a4eff7f5b5642237b0952eb44349e639dd8f83b900c875fbce212"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2733_sched.json",
+    "size_bytes": 5283,
+    "sha256": "ac3fcfcb9394e1910ced685c7694f68cd331715214dceefb0c072ac892cc7707"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2733_shoreline.geojson",
+    "size_bytes": 111918,
+    "sha256": "6e52efb10793c52a8d07f5aeebeeb0a4b879b4e330205db21ba01b007a486e3b"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2745_sched.json",
+    "size_bytes": 6354,
+    "sha256": "ec8e6b4c65a5eb7b73b7fc39a10c1e57b73da9b74674eb56ee746b8ee665620d"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/prepared/P2745_shoreline.geojson",
+    "size_bytes": 237785,
+    "sha256": "ff7bc7926ad980710193f11667565d795e42442db04f8076f92862937e8d0a4b"
+  },
+  {
+    "path": "Online_Resource_1/dota_originals/progress.log",
+    "size_bytes": 16210,
+    "sha256": "b239fac2579f889a3cf4d4d1a5587fc9b4ee08be8ab652bd3f827b2fa251f0ec"
+  },
+  {
+    "path": "Online_Resource_1/records/ap5095_101pt.json",
+    "size_bytes": 653,
+    "sha256": "a207592427008bebd6a45b04135e66e5fb85ba1be002d881e7d98ae78d7ba68e"
+  },
+  {
+    "path": "Online_Resource_1/records/dota_originals/all_labels_containment.csv",
+    "size_bytes": 644135,
+    "sha256": "f4569558c6f6ff8747e89ece8e53cbcca168d2f872085cff25dbbaec9a6e0aba"
+  },
+  {
+    "path": "Online_Resource_1/records/dota_originals/labels_provenance.json",
+    "size_bytes": 8682,
+    "sha256": "51996aadeb06c981d3ece4a4fa4a6e0dd174276616be3a1f648d216b6bf0d2b0"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Dianchi_segment_1.png",
+    "size_bytes": 33728,
+    "sha256": "dc19af5faeb82260e1719f0215082f07daaf42aed7315cb423053aa9be11d137"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Dianchi_segment_2.png",
+    "size_bytes": 34098,
+    "sha256": "ee2e088591bbd2d4cbf7c0312e2a6b3a3dd0b55a1101ffad952b31ea36635658"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Dianchi_segment_3.png",
+    "size_bytes": 34004,
+    "sha256": "0d0084ca68c1974b6023d97cf15f3ee92a07b785eab709f9e622bfc2c4bc1e70"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Erhai_segment_1.png",
+    "size_bytes": 33449,
+    "sha256": "65fff75bc2ee5b4f627f8a79ae8057a682307409562654679a715f430dd9f337"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Erhai_segment_2.png",
+    "size_bytes": 33669,
+    "sha256": "4cdea9281f3218f1ba306a085ed37c887b9ebe642a44527d3b88b4458244084d"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Erhai_segment_3.png",
+    "size_bytes": 33745,
+    "sha256": "b5d6c246dfadc920177a362d05851c322ab63b8b81f87564170133307378dca7"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Fuxian_segment_1.png",
+    "size_bytes": 33771,
+    "sha256": "287621da9fec3bc2522d86f48337ac3ec9a7202584eebbdf2a8c76b1ed749b67"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Fuxian_segment_2.png",
+    "size_bytes": 33969,
+    "sha256": "79e0c75d38869224f111b372828292f40fafb10f34336f9d1d3dff7e2bf7c00f"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/Fuxian_segment_3.png",
+    "size_bytes": 34037,
+    "sha256": "0e5042f2a677e8381115d90a746165d087a9e26bac5425ff64af9be7d5fe491a"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/dota_mask_P0128.png",
+    "size_bytes": 875169,
+    "sha256": "11640bce2ccdab33095edbc9e3481b16aa034837c05d3a790aa924a6c3ad2aa8"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/segments/dota_mask_P0259.png",
+    "size_bytes": 992189,
+    "sha256": "7627c5467f029e323137e1125b0e22961333e4b10ee9c233843bdc09a782ffd2"
+  },
+  {
+    "path": "Online_Resource_1/records/manual_reference/visual_interpretation_report.json",
+    "size_bytes": 3315,
+    "sha256": "bf152e962659d6a1db355c2c1fb48b2cf7bbef814f65bd439cc82f4578fa0e8e"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/Dianchi.geojson",
+    "size_bytes": 189943,
+    "sha256": "bfc80d00a4db4930e5f49e53b72ce39d8502da5d7e1592042363abcb7a8c4246"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/Erhai.geojson",
+    "size_bytes": 248968,
+    "sha256": "c7b05fa3ed329e2833efd5df5fa19fcbf76703d142283ea3e7fc17f8eaeb2607"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/Fuxian.geojson",
+    "size_bytes": 773268,
+    "sha256": "9571af4d3cbed6cc4cba599776abc53d27144af3388ad57022187eb9a925ed41"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/comparison.csv",
+    "size_bytes": 2636,
+    "sha256": "ae43558a305b729e838f5085d11269ff95fd255cdd6581af89b96e90eb732c36"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/geometry.json",
+    "size_bytes": 361203,
+    "sha256": "7c205d1eabb2e5f1e98eafcacdbe85d18e1e7af9cb8e61df77d3b92b18534e75"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/radiometric_offset_verification.json",
+    "size_bytes": 11485,
+    "sha256": "f9c2462c040f7ad43e09e218790ff2d26aa56c49189fcd2433191bcdb9c27523"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/s2_processing_metadata.json",
+    "size_bytes": 6597,
+    "sha256": "767621c3efb51bf61d5f7ed6e61b2d9db33a22dea4df5a360f0833f72e5f23cd"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/scene_radiometry.json",
+    "size_bytes": 4016,
+    "sha256": "89ab6d4ce5977743866d613e33095328cccf79444c9e4d9b256ecaeb73d37840"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/scene_selection_Dianchi.json",
+    "size_bytes": 857,
+    "sha256": "a5030e85e7521a5fcf5204c88c11c93eccfa1b9c63fa6af58bd0cf32225ea0a3"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/scene_selection_Erhai.json",
+    "size_bytes": 853,
+    "sha256": "f6009ccdf4cb1da1389554f3c015c3c04015eb916b50cd453f3d7c23d0682d56"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/scene_selection_Fuxian.json",
+    "size_bytes": 857,
+    "sha256": "a0671613e3ba2619d32f341600d3e70b8fc6031c5dbb9eeb191641b4d64d00f8"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/sensitivity.csv",
+    "size_bytes": 4930,
+    "sha256": "24d40faff6dcfb55e7bad47a9daeaaf4256ab8cd1b277623ccd2475b4e543669"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/shift.csv",
+    "size_bytes": 2740,
+    "sha256": "f3803e7da1fac7677d8e5c8c39188187828d895adfca1bf3bf016d381f217362"
+  },
+  {
+    "path": "Online_Resource_1/records/sentinel2/solver_log_s2.csv",
+    "size_bytes": 3088,
+    "sha256": "3e9108045a7334526f1885f2aed9a077c21528e9efdfd9b9be6da15f3a334aca"
+  },
+  {
+    "path": "Online_Resource_1/records/single_window_containment.json",
+    "size_bytes": 499,
+    "sha256": "e1ae6f1547514e8b28926c43e9e6c48dfc711f50d686d2da78875f7760837750"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/core_intersection_predictions.json",
+    "size_bytes": 925681,
+    "sha256": "7012c58db623fe64d58d834afcb48be2f167eff4c0704bc483d49caf6dfd7563"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/full_grid_predictions.json",
+    "size_bytes": 992407,
+    "sha256": "e56db0c31ac2bcf9f297a2f1d9d86d558e696c135e00775916fc66fcb962f853"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/greedy_predictions.json",
+    "size_bytes": 891801,
+    "sha256": "295b8178ee0d2e2fa50c9afb5d2552d77f801fd6c4cd1ef6a9afa6d26e6accd9"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/pairing.json",
+    "size_bytes": 148,
+    "sha256": "8607599d5d4b6cbe0ade4fb04a74e351326314229089ab2ab3b5f352b3245420"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/provenance.json",
+    "size_bytes": 472,
+    "sha256": "327a90101b48286c4bef3ba210bf9fb291e6e11eba266ca2db0fc05ef38aa870"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/summary.json",
+    "size_bytes": 2251,
+    "sha256": "b6c971b98861bd866d27a1d59e4a0a6add026ebeaf197a4c6665ad14b68d02d4"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/summary_eval_population.json",
+    "size_bytes": 4452,
+    "sha256": "fb4481e868d49488abf52a9789f9939fa2284fbd5d9e97b568de6686243dddde"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/timing.json",
+    "size_bytes": 84,
+    "sha256": "d4bd5f1941581bdaf719c75a26ea46ab07c85db09ec1ee58d4ccce14e7d42410"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/timing_reps.json",
+    "size_bytes": 1331,
+    "sha256": "89b39e7fe52a10c9693cae73655bf9e7e204d8f967c8525a2915447847e17b45"
+  },
+  {
+    "path": "Online_Resource_1/results/dota_detector/ua_predictions.json",
+    "size_bytes": 894421,
+    "sha256": "e7efbec46137eb349c8588fbcf064959b03d2885054f50961ee700fbabbc7114"
+  },
+  {
+    "path": "Online_Resource_1/results/geometry.json",
+    "size_bytes": 106142,
+    "sha256": "868102486f8b732fd0af27f8bbd4aa616309692ef1171a792a935b7f3fe7a8d3"
+  },
+  {
+    "path": "Online_Resource_1/results/matched_originals/full_grid_predictions.json",
+    "size_bytes": 2089065,
+    "sha256": "f60e4d2bd3277823dc28cf1b02f3a1da2f5e40379be39ae259a369505fde253e"
+  },
+  {
+    "path": "Online_Resource_1/results/matched_originals/provenance.json",
+    "size_bytes": 843,
+    "sha256": "1a3516438deeacbb5487fe0076fb5d12de0eaa748445fcc8e115f5e7f153b06a"
+  },
+  {
+    "path": "Online_Resource_1/results/matched_originals/summary.json",
+    "size_bytes": 2953,
+    "sha256": "3a2c8f1c17553f5b6c3bfed3e1ed34a44796f1b179fe48e3877029d15e3dffd0"
+  },
+  {
+    "path": "Online_Resource_1/results/matched_originals/summary_eval_population.json",
+    "size_bytes": 4380,
+    "sha256": "c79ea6ce473abc58872469afe984bb7eedd389e667c3477283a4a75f487431a8"
+  },
+  {
+    "path": "Online_Resource_1/results/matched_originals/ua_predictions.json",
+    "size_bytes": 1211719,
+    "sha256": "be70e97038284fc9dba8575e125b959f63fd5304e9de81059eae4fbe20af35cf"
+  },
+  {
+    "path": "Online_Resource_1/results/sensitivity.csv",
+    "size_bytes": 4920,
+    "sha256": "bfed31c6cdc9da89788db4a66ce57a7cc202b0069cfa4a9533db520150a1e7f9"
+  },
+  {
+    "path": "Online_Resource_1/results_s2/geometry.json",
+    "size_bytes": 361203,
+    "sha256": "7c205d1eabb2e5f1e98eafcacdbe85d18e1e7af9cb8e61df77d3b92b18534e75"
+  },
+  {
+    "path": "Online_Resource_1/results_s2/sensitivity.csv",
+    "size_bytes": 4930,
+    "sha256": "24d40faff6dcfb55e7bad47a9daeaaf4256ab8cd1b277623ccd2475b4e543669"
+  },
+  {
+    "path": "Online_Resource_1/results_s2/solver_log_s2.csv",
+    "size_bytes": 3088,
+    "sha256": "3e9108045a7334526f1885f2aed9a077c21528e9efdfd9b9be6da15f3a334aca"
+  },
+  {
+    "path": "Online_Resource_1/scripts/check_latest_package.py",
+    "size_bytes": 1651,
+    "sha256": "c5794bd1df57aa3b26ee37592a5c7ae9ebd1fa8eab07208006951abd244ae490"
+  },
+  {
+    "path": "Online_Resource_1/scripts/compile_interpretation.py",
+    "size_bytes": 4814,
+    "sha256": "dd28e0d432d9b7f1ad16f560d9bcff0f102ee599dc422cbbcc5a200e19f52ed1"
+  },
+  {
+    "path": "Online_Resource_1/scripts/dota_detector_comparison.py",
+    "size_bytes": 9555,
+    "sha256": "961eb93a9ef2de938ff49da5827f789413b9fc33db6f532eb9f9eaebfa9e25e3"
+  },
+  {
+    "path": "Online_Resource_1/scripts/eval_ap5095.py",
+    "size_bytes": 3886,
+    "sha256": "6b565a40ce217f30e5d8f3d1b31f91eaf134a58ae0fc68f9b2ac9edde97b1052"
+  },
+  {
+    "path": "Online_Resource_1/scripts/eval_populations.py",
+    "size_bytes": 6622,
+    "sha256": "82ec289644440111fc3a74658f81e2c0ecb38ae56ec6fa9034e36dc8a138b1d0"
+  },
+  {
+    "path": "Online_Resource_1/scripts/final_recompute.py",
+    "size_bytes": 13041,
+    "sha256": "78ef709ac06100a53e0ce2452a088c4ada75a89fcddc297206e9ac7e2ebd01a5"
+  },
+  {
+    "path": "Online_Resource_1/scripts/manual_interpretation_segments.py",
+    "size_bytes": 5632,
+    "sha256": "0564eec3fb27378b168d8eed062a6e041d76209943c6b5297091dab262e6c98a"
+  },
+  {
+    "path": "Online_Resource_1/scripts/manual_reference_osm.py",
+    "size_bytes": 6934,
+    "sha256": "78a4d778a5e918ecff2ac3b91e55e1f1be7930f28d31d59c3a787f01a9a9d084"
+  },
+  {
+    "path": "Online_Resource_1/scripts/redraw_review_figures.py",
+    "size_bytes": 5679,
+    "sha256": "44f06f284e2d5132d77bc37a66eddec6991102d33decd0a66c1c845317a0abb8"
+  },
+  {
+    "path": "Online_Resource_1/scripts/regen_fig15.py",
+    "size_bytes": 3917,
+    "sha256": "bc5b13ddeb807a65f012d6fcb4291869f2906e551f8ffc174c208d95bfbb620a"
+  },
+  {
+    "path": "Online_Resource_1/scripts/s2_offset_verification.py",
+    "size_bytes": 5129,
+    "sha256": "fb3b61d5dacfa28ea97f1244e980c0520d4714eaf7e4604fc2f34d03f4f82d00"
+  },
+  {
+    "path": "Online_Resource_1/scripts/section6_reconcile.py",
+    "size_bytes": 12076,
+    "sha256": "6564aebb5021f8119dea125330ca5cecfbe5d071e384e7be00a3c2dd14a7f1e4"
+  },
+  {
+    "path": "Online_Resource_1/scripts/stage_c_fixes.py",
+    "size_bytes": 17907,
+    "sha256": "cfa2fc41e8913e626adb29464d0ec7509f938c968b5c11fe9fdf8b43ef94b06d"
+  },
+  {
+    "path": "Online_Resource_1/scripts/timing_rerun.py",
+    "size_bytes": 2173,
+    "sha256": "abe1e326ae13e635c870d64eed1353b16676bfc05e64ec0e7d41da6dfd0c4ec1"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_01.csv",
+    "size_bytes": 474,
+    "sha256": "ee4cc7eb75bbb16f352d224460d880a230e241580aea8d3f436c9f2a33ffe2c0"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_02.csv",
+    "size_bytes": 472,
+    "sha256": "89f33fbda4bcaa1fa6edd8cb75231fba4352c89f91cd4ed6a600d0100554af16"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_03.csv",
+    "size_bytes": 345,
+    "sha256": "81aa7803ede1628408eebb85f5def07d196da4fde44072ad47026ecf65be6dea"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_04.csv",
+    "size_bytes": 390,
+    "sha256": "95eddcdbc679f099a733e56b456a66499ceff1a115c4d5fd1710907c797c2d96"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_05.csv",
+    "size_bytes": 280,
+    "sha256": "01c329063e791b8cd787bbc92b8d280a82edb55b5fad017c000b26c724a05d7e"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_06.csv",
+    "size_bytes": 279,
+    "sha256": "f669e756dab185c3279c6f3b349da0b30a035b6150a470193cf351d61ce4f546"
+  },
+  {
+    "path": "Online_Resource_1/tables/Table_07.csv",
+    "size_bytes": 295,
+    "sha256": "b5653097ac99b287166046973efd8a802a9e85dd168a35962197f2e3fb96daa4"
+  },
+  {
+    "path": "Online_Resource_2/README_ESM_2.txt",
+    "size_bytes": 1239,
+    "sha256": "91d39f285801e226a08592768eaed3a77b8a57d8405b8311d30792d36503a3ae"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/README.md",
+    "size_bytes": 2263,
+    "sha256": "48de52bd10ccdbe781cb2442154035a2bb34a8def15a994944e30e3c0b061680"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/environment.json",
+    "size_bytes": 248,
+    "sha256": "1b46331ff0bce0fa6897d136bc130be3af1c2f012ba0a362d8dc711508ceeb9d"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/gshhs_dianchi.json",
+    "size_bytes": 11548,
+    "sha256": "9f22967303e56cb8d428a527f6079ad83824ac569286c6d37e6eb61fc61b54ec"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/gshhs_erhai.json",
+    "size_bytes": 10299,
+    "sha256": "359d2e5f73eb5859ab2e17d05344a28eae7edd167c4cb47e3865145def261e67"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/gshhs_fuxian.json",
+    "size_bytes": 7961,
+    "sha256": "d119f0f3287c337110a84fdef4d3c5b755e8638ae7477265a8be5beb2f9e8ad6"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/headline_reproduction.csv",
+    "size_bytes": 958,
+    "sha256": "3b87f7a3580eaf953ef33c5cfaa3f9c4ce0bb891acec34c9b5cfcb9f55ae2f9e"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/sentinel2_mndwi_dianchi.json",
+    "size_bytes": 11404,
+    "sha256": "7383fcdda0c559beffae678d433ccb86d0198873b84d90ee5d0cf1be1fe6ba73"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/sentinel2_mndwi_erhai.json",
+    "size_bytes": 11871,
+    "sha256": "88c8a8f8fce8e792918affce402e565bf8569ad0d2e369b889936e95551aafa4"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/sentinel2_mndwi_fuxian.json",
+    "size_bytes": 9376,
+    "sha256": "656000dedd8f1777e2df3bc0bab3cc38d3beb3f6ff89d82136df8ed76ec6b9db"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/headline_results/synthetic_topology_tests.csv",
+    "size_bytes": 339,
+    "sha256": "326b705a33230c477106ea44364c5c702a7271412917ffa1ea162e2fae06370f"
+  },
+  {
+    "path": "Online_Resource_2/reproducibility/ua_riptile_reference.py",
+    "size_bytes": 14297,
+    "sha256": "61c97632eb368567043a0928a25983ae139a5a22ce734a1414dcd51466e70a26"
+  },
+  {
+    "path": "Online_Resource_2/results/geometry.json",
+    "size_bytes": 106142,
+    "sha256": "868102486f8b732fd0af27f8bbd4aa616309692ef1171a792a935b7f3fe7a8d3"
+  },
+  {
+    "path": "Online_Resource_2/results_s2/geometry.json",
+    "size_bytes": 361203,
+    "sha256": "7c205d1eabb2e5f1e98eafcacdbe85d18e1e7af9cb8e61df77d3b92b18534e75"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 5395,
+    "sha256": "684a8d0862704ef94fad53756623fd83d871d4a13aa05f8e3e7acc5ce42e27cb"
+  }
+]
